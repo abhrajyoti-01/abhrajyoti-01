@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=121" width="100%" alt="/dev/dungeon replay: daemon #34 at depth 3 /usr/lib, turns 45240 to 45640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=122" width="100%" alt="/dev/dungeon replay: daemon #34 at depth 5 /proc, turns 45640 to 46040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#121</b> · rendered 2026-11-29 20:26 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#122</b> · rendered 2026-11-30 02:12 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 33 daemons lost · 2,417 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 33 daemons lost · 2,431 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #034 · depth 03 /usr/lib · turn 045640 @@
+@@ /dev/dungeon · daemon #034 · depth 05 /proc · turn 046040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #034   lvl 03 │
- │            ┌───────┐                                │ pid 1311   exploring │
- │            │·······│                                │                      │
- │            │·······│                                │ HP █████████   43/43 │
- │            │·······+                                │ XP ░░░░░░░░░      3% │
- │            └─────@─┘                                │                      │
- │                  ░                                  │ atk 06        def 04 │
- │                                                     │ ) printf          +0 │
- │                                                     │ [ unit_tests      +2 │
- │                                                     │ ! hotfix          x3 │
- │                                                     │ * stars           18 │
- │                                                     │                      │
- │                                                     │ depth 03   kills 009 │
- │                                                     │                      │
- │                                                     │ in view        clear │
- │                                                     │                      │
+ │                                                     │ DAEMON #034   lvl 05 │
+ │                                                     │ pid 1311   exploring │
+ │          ┌─────┐                                    │                      │
+ │          │·····│                                    │ HP ███████░░   46/61 │
+ │          │·····│                                    │ XP █░░░░░░░░     15% │
+ │        ░░+·····│                                    │                      │
+ │        ░ └────+┘                                    │ atk 14        def 06 │
+ │        ░      ░                                     │ ) strace          +6 │
+ │        ░      ░@░                                   │ [ type_system     +3 │
+ │        ░      ░                                     │ ! hotfix          x3 │
+ │        ░                                            │ * stars          101 │
+ │   ┌────+┐                                           │                      │
+ │   │·····│                                           │ depth 05   kills 023 │
+ │   │·····│                                           │                      │
+ │   │·····│                                           │ in view        clear │
+ │   └─────┘                                           │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /usr/lib 10% mapped · record depth 23 by #031 · 33 daemons lost            │
+ │ /proc 25% mapped · record depth 23 by #031 · 33 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 045572  kill    squashed null_pointer · +9 xp
-+ 045574  loot    collected 18 stars
-+ 045611  loot    applied a spare hotfix on the spot
-+ 045622  kill    squashed off_by_one · +6 xp
-! 045622  lvlup   daemon reached lvl 3 · +7 max hp
-+ 045625  loot    applied a spare hotfix on the spot
-@@ 045638  deploy  deployed → depth 03 /usr/lib @@
++ 045915  loot    collected 28 stars
+@@ 046002  deploy  deployed → depth 05 /proc @@
++ 046005  loot    applied a spare hotfix on the spot
++ 046009  loot    applied a spare hotfix on the spot
+# 046027  blink   heisenbug moved when observed
++ 046034  kill    squashed heisenbug · +32 xp
+! 046034  lvlup   daemon reached lvl 5 · +9 max hp
 ```
 
 </details>
@@ -313,7 +313,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 day ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 25 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 27 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/QuizGame"><strong>QuizGame</strong></a><br /><sub>React 18 + Vite quiz app with 1,009 questions across 20 topics — Python standard-li…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 2 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 26 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 28 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/QuizGame"><strong>QuizGame</strong></a><br /><sub>React 18 + Vite quiz app with 1,009 questions across 20 topics — Python standard-li…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
