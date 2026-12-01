@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=124" width="100%" alt="/dev/dungeon replay: daemon #35 at depth 4 /var/log, turns 46440 to 46840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=125" width="100%" alt="/dev/dungeon replay: daemon #36 at depth 3 /usr/lib, turns 46840 to 47240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#124</b> · rendered 2026-12-01 03:07 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#125</b> · rendered 2026-12-01 20:54 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 34 daemons lost · 2,469 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 35 daemons lost · 2,482 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#035` | depth 5 · `/proc` | 5 | 24 | `deadlock` | 629 turns |
 | `#034` | depth 6 · `/sys` | 7 | 39 | `segfault` | 925 turns |
 | `#033` | depth 9 · `/etc/init.d` | 10 | 65 | `segfault` | 1,364 turns |
 | `#032` | depth 6 · `/sys` | 7 | 34 | `heisenbug` | 633 turns |
 | `#031` | depth 23 · `/dev/null/36fb` | 19 | 210 | `zombie_process` | 3,516 turns |
-| `#030` | depth 15 · `/dev/null/4540` | 14 | 127 | `segfault` | 1,948 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #035 · depth 04 /var/log · turn 046840 @@
+@@ /dev/dungeon · daemon #036 · depth 03 /usr/lib · turn 047240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #035   lvl 05 │
- │      ┌──────┐      ┌─────────┐                      │ pid 12961  deploying │
- │      │······│      │·········│                      │                      │
- │      │····>·│      │·········│                      │ HP ████████░   52/61 │
- │      └+─────┘      │·········│                      │ XP ░░░░░░░░░      4% │
- │       ░            └──+──────┘   ┌─────────┐        │                      │
- │       ░               ░          │·········│        │ atk 08        def 03 │
- │   ┌───+────────┐      ░          │·········│        │ ) printf          +0 │
- │   │············│   ┌──+─────┐    │·········│        │ [ no_tests        +0 │
- │   │············+░░░+········│    └─+───────┘        │ ! hotfix          x0 │
- │   │············│   │········│      ░                │ * stars          125 │
- │   └────────────┘   │········│      ░                │                      │
- │                    │········│    ┌─+─────┐          │ depth 04   kills 022 │
- │                    │········@░░░░+·······│          │                      │
- │                    └────────┘    │·······│          │ in view        clear │
- │                                  └───────┘          │                      │
+ │                                                     │ DAEMON #036   lvl 03 │
+ │     ┌─────┐                                         │ pid 8080   exploring │
+ │     │·>···│                                         │                      │
+ │     │·····│  ┌────────────┐                         │ HP █████████   46/46 │
+ │     └───+─┘  │············│   ┌─────┐               │ XP ██░░░░░░░     21% │
+ │         ░    │············│   │·····+               │                      │
+ │         ░    │··········@·+░░░+·····│               │ atk 10        def 02 │
+ │         ░    └─+──────────┘ ░ └─────┘               │ ) gdb             +4 │
+ │         ░      ░            ░                       │ [ no_tests        +0 │
+ │         ░      ░            ░                       │ ! hotfix          x3 │
+ │     ┌───+──────+┐         ┌─+──────────┐            │ * stars           89 │
+ │     │···········│         │············│            │                      │
+ │     │···········│         │············│            │ depth 03   kills 011 │
+ │     │···········│         │············│            │                      │
+ │     └───────────┘         └────────────┘            │ in view        clear │
+ │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /var/log 100% mapped · record depth 23 by #031 · 34 daemons lost           │
+ │ /usr/lib 80% mapped · record depth 23 by #031 · 35 daemons lost            │
  └────────────────────────────────────────────────────────────────────────────┘
-- 046810  hit     zombie_process hit for 13 · critical · hp 11/53
-! 046811  heal    applied a hotfix · +27 hp
-+ 046813  kill    squashed zombie_process · +22 xp
-+ 046817  kill    squashed null_pointer · +12 xp
-+ 046820  kill    squashed null_pointer · +12 xp
-! 046820  lvlup   daemon reached lvl 5 · +8 max hp
-+ 046827  loot    collected 28 stars
+@@ 047143  deploy  deployed → depth 03 /usr/lib @@
++ 047165  kill    squashed null_pointer · +10 xp
+! 047165  lvlup   daemon reached lvl 3 · +8 max hp
++ 047168  loot    applied a spare hotfix on the spot
+# 047195  salvage scrapped a spare gdb for 15 stars
++ 047207  kill    squashed null_pointer · +10 xp · critical
++ 047209  loot    collected 24 stars
 ```
 
 </details>
