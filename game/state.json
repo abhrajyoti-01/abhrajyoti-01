@@ -1,397 +1,443 @@
 {
  "v": 1,
  "seed": 2055,
- "rng": 4053512629,
- "tick": 133,
- "turn": 50440,
- "run": 37,
- "depth": 20,
- "floorTurn": 98,
- "nextId": 2842,
+ "rng": 3980752399,
+ "tick": 134,
+ "turn": 50840,
+ "run": 38,
+ "depth": 4,
+ "floorTurn": 8,
+ "nextId": 2864,
  "tiles": [
   "                                                     ",
-  "                      #######   #######              ",
-  "                      #.....+,,,+.....#              ",
-  "                      #.....#   #.....#  ##########  ",
-  "        ############  #.....#   #.....#  #........#  ",
-  "        #..........#  #.....#   #.....#  #........#  ",
-  "        #..........+,,+.....#   #.....#  #+########  ",
-  "        #..........#  #######   #####+#   ,          ",
-  "        #..>.......#                 ,    ,          ",
-  "        #..........#                 ,    ,          ",
-  "        ############            #####+####+#         ",
-  "                                #..........#         ",
-  "                                #..........#         ",
-  "                                #..........#         ",
-  "                                ############         ",
-  "                                                     ",
+  "    #############                      #########     ",
+  "    #...........#                      #.......#     ",
+  "    #...........#                      #.......#     ",
+  "    ##+####+#####                      #.......#     ",
+  "      ,    ,        ##########         #.......#     ",
+  "      ,,,,,,        #........#         #+#####+#     ",
+  "      ,    ,        #........#          ,     ,      ",
+  " #####+#  #+######  #........#        ,,,     ,      ",
+  " #.....#  #......+,,+........#        ,       ,      ",
+  " #.....#  #......#  #........+,, #####+#  ####+##    ",
+  " #.....#  #......#  ########## ,,+.....#  #.....#    ",
+  " #######  ########               #.....#  #.....#    ",
+  "                                 #######  #.>...#    ",
+  "                                          #.....#    ",
+  "                                          #######    ",
   "                                                     "
  ],
  "rooms": [
   {
-   "x": 9,
-   "y": 5,
-   "w": 10,
-   "h": 5
-  },
-  {
-   "x": 23,
-   "y": 2,
+   "x": 2,
+   "y": 9,
    "w": 5,
-   "h": 5
-  },
-  {
-   "x": 33,
-   "y": 2,
-   "w": 5,
-   "h": 5
-  },
-  {
-   "x": 33,
-   "y": 11,
-   "w": 10,
    "h": 3
   },
   {
-   "x": 42,
-   "y": 4,
-   "w": 8,
+   "x": 5,
+   "y": 2,
+   "w": 11,
    "h": 2
+  },
+  {
+   "x": 11,
+   "y": 9,
+   "w": 6,
+   "h": 3
+  },
+  {
+   "x": 21,
+   "y": 6,
+   "w": 8,
+   "h": 5
+  },
+  {
+   "x": 34,
+   "y": 11,
+   "w": 5,
+   "h": 2
+  },
+  {
+   "x": 40,
+   "y": 2,
+   "w": 7,
+   "h": 4
+  },
+  {
+   "x": 43,
+   "y": 11,
+   "w": 5,
+   "h": 4
   }
  ],
  "monsters": [
   {
-   "id": 2834,
-   "k": "x",
-   "x": 14,
-   "y": 5,
-   "hp": 47,
-   "maxHp": 47,
-   "atk": 23,
-   "def": 6,
+   "id": 2857,
+   "k": "b",
+   "x": 26,
+   "y": 9,
+   "hp": 10,
+   "maxHp": 10,
+   "atk": 6,
+   "def": 1,
    "awake": true
   },
   {
-   "id": 2836,
+   "id": 2858,
    "k": "z",
-   "x": 17,
-   "y": 6,
-   "hp": 121,
-   "maxHp": 121,
-   "atk": 26,
-   "def": 8,
+   "x": 47,
+   "y": 11,
+   "hp": 34,
+   "maxHp": 34,
+   "atk": 9,
+   "def": 3,
+   "awake": false
+  },
+  {
+   "id": 2859,
+   "k": "x",
+   "x": 22,
+   "y": 8,
+   "hp": 13,
+   "maxHp": 13,
+   "atk": 6,
+   "def": 1,
+   "awake": false
+  },
+  {
+   "id": 2860,
+   "k": "x",
+   "x": 45,
+   "y": 3,
+   "hp": 13,
+   "maxHp": 13,
+   "atk": 6,
+   "def": 1,
+   "awake": false
+  },
+  {
+   "id": 2861,
+   "k": "r",
+   "x": 27,
+   "y": 9,
+   "hp": 19,
+   "maxHp": 19,
+   "atk": 7,
+   "def": 2,
    "awake": true
   },
   {
-   "id": 2838,
-   "k": "x",
-   "x": 16,
-   "y": 5,
-   "hp": 47,
-   "maxHp": 47,
-   "atk": 23,
-   "def": 6,
-   "awake": true
+   "id": 2862,
+   "k": "r",
+   "x": 46,
+   "y": 3,
+   "hp": 19,
+   "maxHp": 19,
+   "atk": 7,
+   "def": 2,
+   "awake": false
   },
   {
-   "id": 2839,
-   "k": "x",
+   "id": 2863,
+   "k": "l",
    "x": 13,
-   "y": 5,
-   "hp": 47,
-   "maxHp": 47,
-   "atk": 23,
-   "def": 6,
-   "awake": true
-  },
-  {
-   "id": 2840,
-   "k": "S",
-   "x": 15,
-   "y": 5,
-   "hp": 174,
-   "maxHp": 174,
-   "atk": 28,
-   "def": 9,
-   "awake": true
-  },
-  {
-   "id": 2841,
-   "k": "D",
-   "x": 17,
-   "y": 5,
-   "hp": 44,
-   "maxHp": 197,
-   "atk": 17,
-   "def": 6,
-   "awake": true
+   "y": 2,
+   "hp": 27,
+   "maxHp": 27,
+   "atk": 6,
+   "def": 2,
+   "awake": false
   }
  ],
- "items": [],
+ "items": [
+  {
+   "k": "!",
+   "x": 45,
+   "y": 11,
+   "v": 0
+  },
+  {
+   "k": "*",
+   "x": 43,
+   "y": 2,
+   "v": 16
+  }
+ ],
  "hero": {
-  "x": 18,
-  "y": 5,
-  "hp": 112,
-  "maxHp": 155,
-  "atk": 20,
-  "def": 9,
-  "lvl": 17,
-  "xp": 801,
-  "tool": 7,
-  "guard": 6,
-  "potions": 2,
-  "stars": 2473,
-  "kills": 177,
-  "pid": 13783,
-  "born": 47690,
-  "mode": "blocked",
-  "stun": 1,
+  "x": 21,
+  "y": 9,
+  "hp": 56,
+  "maxHp": 56,
+  "atk": 7,
+  "def": 3,
+  "lvl": 4,
+  "xp": 38,
+  "tool": 2,
+  "guard": 0,
+  "potions": 3,
+  "stars": 38,
+  "kills": 15,
+  "pid": 25236,
+  "born": 50456,
+  "mode": "fighting",
+  "stun": 0,
   "resting": false,
-  "lastHit": "D"
+  "lastHit": "x"
  },
  "log": [
   {
-   "t": 50209,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed bug · +11 xp"
-  },
-  {
-   "t": 50211,
-   "c": "#",
-   "tag": "salvage",
-   "m": "scrapped a spare ebpf for 40 stars"
-  },
-  {
-   "t": 50214,
-   "c": "+",
-   "tag": "loot",
-   "m": "stashed a hotfix (3/3)"
-  },
-  {
-   "t": 50224,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed off_by_one · +18 xp"
-  },
-  {
-   "t": 50226,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed bug · +11 xp"
-  },
-  {
-   "t": 50228,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed null_pointer · +28 xp"
-  },
-  {
-   "t": 50230,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed race_condition · +43 xp"
-  },
-  {
-   "t": 50231,
-   "c": "+",
-   "tag": "loot",
-   "m": "applied a spare hotfix on the spot"
-  },
-  {
-   "t": 50237,
-   "c": "@@",
-   "tag": "deploy",
-   "m": "deployed → depth 19 /dev/null/be1e"
-  },
-  {
-   "t": 50244,
-   "c": "+",
-   "tag": "loot",
-   "m": "applied a spare hotfix on the spot"
-  },
-  {
-   "t": 50258,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed null_pointer · +30 xp"
-  },
-  {
-   "t": 50260,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed off_by_one · +19 xp"
-  },
-  {
-   "t": 50264,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed memory_leak · +37 xp"
-  },
-  {
-   "t": 50265,
-   "c": "!",
-   "tag": "heal",
-   "m": "applied a hotfix · +67 hp"
-  },
-  {
-   "t": 50268,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed zombie_process · +55 xp · critical"
-  },
-  {
-   "t": 50269,
-   "c": "!",
-   "tag": "heal",
-   "m": "applied a hotfix · +67 hp"
-  },
-  {
-   "t": 50273,
+   "t": 50456,
    "c": "-",
-   "tag": "hit",
-   "m": "segfault hit for 32 · critical · hp 36/155"
+   "tag": "exit",
+   "m": "daemon #37 killed by segfault in /dev/null/5c55 · exit 139 SIGSEGV"
   },
   {
-   "t": 50274,
-   "c": "!",
-   "tag": "heal",
-   "m": "applied a hotfix · +67 hp"
-  },
-  {
-   "t": 50275,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed segfault · +111 xp"
-  },
-  {
-   "t": 50276,
-   "c": "+",
-   "tag": "loot",
-   "m": "collected 76 stars"
-  },
-  {
-   "t": 50290,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed race_condition · +44 xp · critical"
-  },
-  {
-   "t": 50293,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed off_by_one · +19 xp"
-  },
-  {
-   "t": 50296,
-   "c": "+",
-   "tag": "loot",
-   "m": "stashed a hotfix (1/3)"
-  },
-  {
-   "t": 50312,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed off_by_one · +19 xp"
-  },
-  {
-   "t": 50313,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed bug · +11 xp"
-  },
-  {
-   "t": 50315,
-   "c": "!",
-   "tag": "heal",
-   "m": "applied a hotfix · +67 hp"
-  },
-  {
-   "t": 50319,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed zombie_process · +55 xp"
-  },
-  {
-   "t": 50328,
-   "c": "!",
-   "tag": "docs",
-   "m": "read the docs · +114 xp"
-  },
-  {
-   "t": 50342,
-   "c": "@@",
-   "tag": "deploy",
-   "m": "deployed → depth 20 /dev/null/5c55"
-  },
-  {
-   "t": 50348,
+   "t": 50456,
    "c": "#",
-   "tag": "salvage",
-   "m": "scrapped a spare formal_proof for 35 stars"
+   "tag": "fork",
+   "m": "daemon #38 spawned in /home · pid 25236"
   },
   {
-   "t": 50355,
-   "c": "-",
-   "tag": "hit",
-   "m": "race_condition hit for 26 · critical · hp 92/155"
-  },
-  {
-   "t": 50356,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed race_condition · +46 xp"
-  },
-  {
-   "t": 50358,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed bug · +12 xp · critical"
-  },
-  {
-   "t": 50361,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed null_pointer · +31 xp"
-  },
-  {
-   "t": 50370,
+   "t": 50458,
    "c": "+",
    "tag": "loot",
-   "m": "stashed a hotfix (1/3)"
+   "m": "collected 4 stars"
   },
   {
-   "t": 50387,
+   "t": 50469,
    "c": "+",
    "tag": "kill",
-   "m": "squashed off_by_one · +19 xp"
+   "m": "squashed bug · +3 xp · critical"
   },
   {
-   "t": 50390,
-   "c": "+",
-   "tag": "kill",
-   "m": "squashed race_condition · +46 xp"
-  },
-  {
-   "t": 50423,
+   "t": 50470,
    "c": "+",
    "tag": "loot",
    "m": "stashed a hotfix (2/3)"
   },
   {
-   "t": 50439,
-   "c": "#",
-   "tag": "lock",
-   "m": "deadlock grabbed the mutex · daemon blocked"
+   "t": 50474,
+   "c": "+",
+   "tag": "loot",
+   "m": "stashed a hotfix (3/3)"
   },
   {
-   "t": 50440,
+   "t": 50493,
+   "c": "!",
+   "tag": "equip",
+   "m": "grep (+2 atk) replaces printf"
+  },
+  {
+   "t": 50510,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed bug · +3 xp"
+  },
+  {
+   "t": 50511,
+   "c": "+",
+   "tag": "loot",
+   "m": "applied a spare hotfix on the spot"
+  },
+  {
+   "t": 50512,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed off_by_one · +5 xp"
+  },
+  {
+   "t": 50523,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed off_by_one · +5 xp"
+  },
+  {
+   "t": 50523,
+   "c": "!",
+   "tag": "lvlup",
+   "m": "daemon reached lvl 2 · +8 max hp"
+  },
+  {
+   "t": 50524,
+   "c": "+",
+   "tag": "loot",
+   "m": "collected 4 stars"
+  },
+  {
+   "t": 50541,
+   "c": "!",
+   "tag": "equip",
+   "m": "gdb (+4 atk) replaces grep"
+  },
+  {
+   "t": 50543,
+   "c": "@@",
+   "tag": "deploy",
+   "m": "deployed → depth 02 /usr/src"
+  },
+  {
+   "t": 50551,
+   "c": "-",
+   "tag": "hit",
+   "m": "null_pointer hit for 9 · critical · hp 29/38"
+  },
+  {
+   "t": 50552,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed null_pointer · +9 xp · critical"
+  },
+  {
+   "t": 50554,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed null_pointer · +9 xp · critical"
+  },
+  {
+   "t": 50565,
+   "c": "+",
+   "tag": "loot",
+   "m": "applied a spare hotfix on the spot"
+  },
+  {
+   "t": 50578,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed null_pointer · +9 xp · critical"
+  },
+  {
+   "t": 50625,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed null_pointer · +9 xp"
+  },
+  {
+   "t": 50625,
+   "c": "!",
+   "tag": "lvlup",
+   "m": "daemon reached lvl 3 · +9 max hp"
+  },
+  {
+   "t": 50626,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed bug · +3 xp"
+  },
+  {
+   "t": 50643,
    "c": "#",
-   "tag": "lock",
-   "m": "deadlock grabbed the mutex · daemon blocked"
+   "tag": "salvage",
+   "m": "scrapped a spare gdb for 15 stars"
+  },
+  {
+   "t": 50645,
+   "c": "!",
+   "tag": "docs",
+   "m": "read the docs · +12 xp"
+  },
+  {
+   "t": 50715,
+   "c": "@@",
+   "tag": "deploy",
+   "m": "deployed → depth 03 /usr/lib"
+  },
+  {
+   "t": 50730,
+   "c": "-",
+   "tag": "hit",
+   "m": "race_condition hit for 9 · critical · hp 38/47"
+  },
+  {
+   "t": 50731,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed race_condition · +16 xp · critical"
+  },
+  {
+   "t": 50734,
+   "c": "+",
+   "tag": "loot",
+   "m": "applied a spare hotfix on the spot"
+  },
+  {
+   "t": 50739,
+   "c": "!",
+   "tag": "docs",
+   "m": "read the docs · +18 xp"
+  },
+  {
+   "t": 50748,
+   "c": "#",
+   "tag": "salvage",
+   "m": "scrapped a spare gdb for 15 stars"
+  },
+  {
+   "t": 50783,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed bug · +4 xp"
+  },
+  {
+   "t": 50787,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed null_pointer · +10 xp"
+  },
+  {
+   "t": 50787,
+   "c": "!",
+   "tag": "lvlup",
+   "m": "daemon reached lvl 4 · +9 max hp"
+  },
+  {
+   "t": 50790,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed memory_leak · +13 xp"
+  },
+  {
+   "t": 50804,
+   "c": "+",
+   "tag": "loot",
+   "m": "applied a spare hotfix on the spot"
+  },
+  {
+   "t": 50819,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed race_condition · +16 xp"
+  },
+  {
+   "t": 50828,
+   "c": "+",
+   "tag": "kill",
+   "m": "squashed off_by_one · +7 xp"
+  },
+  {
+   "t": 50832,
+   "c": "@@",
+   "tag": "deploy",
+   "m": "deployed → depth 04 /var/log"
+  },
+  {
+   "t": 50835,
+   "c": "+",
+   "tag": "loot",
+   "m": "applied a spare hotfix on the spot"
   }
  ],
  "graveyard": [
+  {
+   "run": 37,
+   "depth": 20,
+   "path": "/dev/null/5c55",
+   "lvl": 18,
+   "kills": 180,
+   "stars": 2473,
+   "killer": "segfault",
+   "turns": 2766
+  },
   {
    "run": 36,
    "depth": 5,
@@ -441,40 +487,30 @@
    "stars": 83,
    "killer": "heisenbug",
    "turns": 633
-  },
-  {
-   "run": 31,
-   "depth": 23,
-   "path": "/dev/null/36fb",
-   "lvl": 19,
-   "kills": 210,
-   "stars": 3426,
-   "killer": "zombie_process",
-   "turns": 3516
   }
  ],
  "records": {
   "bestDepth": 23,
   "bestRun": 31,
-  "deaths": 36,
-  "kills": 2677
+  "deaths": 37,
+  "kills": 2695
  },
  "seen": [
   "00000000000000000000000000000000000000000000000000000",
-  "00000000000000000000001111111111111111100000000000000",
-  "00000000000000000000001111111111111111100000000000000",
-  "00000000000000000000001111111111111111100111111111100",
-  "00000000111111111111001111111000111111100111111111100",
-  "00000000111111111111111111111000111111100111111111100",
-  "00000000111111111111111111111000111111100111111111100",
-  "00000000111111111111111111111000111111100111000000000",
-  "00000000111111111111000000000000000011100111000000000",
-  "00000000111111111111000000000000000011100111000000000",
-  "00000000111111111111000000000000111111111111000000000",
-  "00000000000000000000000000000000111111111111000000000",
-  "00000000000000000000000000000000111111111111000000000",
-  "00000000000000000000000000000000111111111111000000000",
-  "00000000000000000000000000000000111111111111000000000",
+  "00000000000000000000000000000000000000000000000000000",
+  "00000000000000000000000000000000000000000000000000000",
+  "00000000000000000000000000000000000000000000000000000",
+  "00000000000000000000000000000000000000000000000000000",
+  "00000000000000000000111111111100000000000000000000000",
+  "00000000000000000000111111111100000000000000000000000",
+  "00000000000000000000111111111100000000000000000000000",
+  "00000000001111111111111111111100000000000000000000000",
+  "00000000001111111111111111111100000000000000000000000",
+  "00000000001111111111111111111100000000000000000000000",
+  "00000000001111111100111111111100000000000000000000000",
+  "00000000001111111100000000000000000000000000000000000",
+  "00000000000000000000000000000000000000000000000000000",
+  "00000000000000000000000000000000000000000000000000000",
   "00000000000000000000000000000000000000000000000000000",
   "00000000000000000000000000000000000000000000000000000"
  ]
