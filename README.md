@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=136" width="100%" alt="/dev/dungeon replay: daemon #38 at depth 9 /etc/init.d, turns 51240 to 51640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=137" width="100%" alt="/dev/dungeon replay: daemon #38 at depth 11 /dev/null/cc62, turns 51640 to 52040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#136</b> · rendered 2026-12-07 00:08 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#137</b> · rendered 2026-12-07 07:58 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 37 daemons lost · 2,742 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 37 daemons lost · 2,764 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #038 · depth 09 /etc/init.d · turn 051640 @@
+@@ /dev/dungeon · daemon #038 · depth 11 /dev/null/cc62 · turn 052040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #038   lvl 10 │
+ │                                                     │ DAEMON #038   lvl 12 │
  │                                                     │ pid 25236  exploring │
+ │              ┌────────┐                             │                      │
+ │              │········│                             │ HP ████████░ 107/116 │
+ │              │········│                             │ XP ██████░░░     61% │
+ │              │········+░░░░░░                       │                      │
+ │              └+───────┘     ░ ┌────────────┐        │ atk 28        def 13 │
+ │               @             ░░+············│        │ ) rr             +13 │
+ │               ░               │············│        │ [ fuzzer          +6 │
+ │                               │············│        │ ! hotfix          x3 │
+ │                               └────────────┘        │ * stars          849 │
  │                                                     │                      │
- │                                     ┌─────────┐     │ HP █████████ 101/101 │
- │                                     +···@·····│     │ XP █████░░░░     58% │
- │                                     │·········│     │                      │
- │                                     └────────+┘     │ atk 23        def 12 │
- │                                              ░      │ ) perf           +10 │
- │                                              ░      │ [ fuzzer          +6 │
- │                                              ░      │ ! hotfix          x2 │
- │                                         ┌────+────┐ │ * stars          538 │
- │                                         │·········│ │                      │
- │                                         │·········│ │ depth 09   kills 062 │
- │                                         │·········│ │                      │
- │                                         │·········│ │ in view        clear │
- │                                         └─────────┘ │                      │
+ │                                                     │ depth 11   kills 084 │
+ │                                                     │                      │
+ │                                                     │ in view        clear │
+ │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /etc/init.d 28% mapped · record depth 23 by #031 · 37 daemons lost         │
+ │ /dev/null/cc62 57% mapped · record depth 23 by #031 · 37 daemons lost      │
  └────────────────────────────────────────────────────────────────────────────┘
-@@ 051587  deploy  deployed → depth 09 /etc/init.d @@
-+ 051593  loot    collected 72 stars
-+ 051607  kill    squashed heisenbug · +44 xp
-+ 051610  kill    squashed zombie_process · +33 xp · critical
-+ 051614  loot    collected 45 stars
-+ 051615  loot    stashed a hotfix (2/3)
-+ 051625  loot    collected 72 stars
++ 051928  loot    collected 90 stars
++ 051930  loot    collected 80 stars
+@@ 052002  deploy  deployed → depth 11 /dev/null/cc62 @@
+# 052027  blink   heisenbug moved when observed
++ 052028  kill    squashed bug · +8 xp
++ 052030  kill    squashed heisenbug · +50 xp
++ 052033  kill    squashed memory_leak · +25 xp
 ```
 
 </details>
