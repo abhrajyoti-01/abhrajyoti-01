@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=139" width="100%" alt="/dev/dungeon replay: daemon #38 at depth 17 /dev/null/81af, turns 52440 to 52840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=140" width="100%" alt="/dev/dungeon replay: daemon #38 at depth 20 /dev/null/5c55, turns 52840 to 53240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#139</b> · rendered 2026-12-08 07:38 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#140</b> · rendered 2026-12-08 19:46 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 37 daemons lost · 2,831 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 37 daemons lost · 2,859 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #038 · depth 17 /dev/null/81af · turn 052840 @@
+@@ /dev/dungeon · daemon #038 · depth 20 /dev/null/5c55 · turn 053240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #038   lvl 17 │
- │               ┌──────┐                              │ pid 25236   fighting │
- │               │······│     ┌──────┐                 │                      │
- │               │······+░░░░░+······│                 │ HP ███████░░ 128/155 │
- │  ┌──────┐     │······│     │······│                 │ XP ░░░░░░░░░      4% │
- │  │······│     │······│     │······│                 │                      │
- │  │·>····│     └──+───┘     │······+░░ ┌─────────┐   │ atk 36        def 17 │
- │  │······│        ░         └──────┘ ░░+·········│   │ ) ebpf           +16 │
- │  │··!···│        ░                    │·········│   │ [ formal_proof    +8 │
- │  │···[S@│  ┌─────+────┐               │·········│   │ ! hotfix          x0 │
- │  └─────+┘  │··········│               └─────────┘   │ * stars         2156 │
- │        ░   │··········│                             │                      │
- │        ░░░░+··········│                             │ depth 17   kills 151 │
- │            └──────────┘                             │                      │
- │                                                     │ in view            1 │
- │                                                     │ S segfault       ███ │
+ │                                                     │ DAEMON #038   lvl 18 │
+ │  ┌───────┐                    ┌───────────┐         │ pid 25236   fighting │
+ │  │·······│                    │···········│         │                      │
+ │  │·······│                    │·H·········│         │ HP ██████░░░ 103/163 │
+ │  └──────+┘                    │··@········│         │ XP ████░░░░░     49% │
+ │         ░         ┌───────┐ ░░+···········│         │                      │
+ │         ░         │·······+░░ └──────+────┘         │ atk 37        def 18 │
+ │    ┌────+──┐ ░░░░░+·······│                         │ ) ebpf           +16 │
+ │    │·······+░░  ░ └──────+┘                         │ [ formal_proof    +8 │
+ │    │·······│    ░░       ░                          │ ! hotfix          x1 │
+ │    └───────┘     ░       ░                          │ * stars         3252 │
+ │                 ┌+───────+───┐                      │                      │
+ │                 │············│                      │ depth 20   kills 179 │
+ │                 │············│                      │                      │
+ │                 └────────────┘                      │ in view            1 │
+ │                                                     │ H heisenbug      ░░░ │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev/null/81af 100% mapped · record depth 23 by #031 · 37 daemons lost     │
+ │ /dev/null/5c55 90% mapped · record depth 23 by #031 · 37 daemons lost      │
  └────────────────────────────────────────────────────────────────────────────┘
-- 052835  hit     segfault hit for 28 · critical · hp 63/146
-- 052836  hit     segfault hit for 28 · critical · hp 35/146
-- 052836  hit     segfault hit for 28 · critical · hp 7/146
-! 052837  heal    applied a hotfix · +64 hp
-! 052839  heal    applied a hotfix · +64 hp
-+ 052840  kill    squashed segfault · +102 xp
-! 052840  lvlup   daemon reached lvl 17 · +9 max hp
++ 053176  loot    collected 160 stars
+! 053183  docs    read the docs · +120 xp
++ 053229  kill    squashed memory_leak · +39 xp
+- 053230  hit     race_condition hit for 25 · critical · hp 89/163
++ 053232  kill    squashed race_condition · +46 xp · critical
+! 053237  heal    applied a hotfix · +71 hp
+# 053239  blink   heisenbug moved when observed
 ```
 
 </details>
