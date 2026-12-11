@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=144" width="100%" alt="/dev/dungeon replay: daemon #39 at depth 10 /root, turns 54440 to 54840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=145" width="100%" alt="/dev/dungeon replay: daemon #39 at depth 12 /dev/null/6a99, turns 54840 to 55240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#144</b> · rendered 2026-12-11 01:58 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#145</b> · rendered 2026-12-11 18:01 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 38 daemons lost · 2,933 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 38 daemons lost · 2,962 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #039 · depth 10 /root · turn 054840 @@
+@@ /dev/dungeon · daemon #039 · depth 12 /dev/null/6a99 · turn 055240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #039   lvl 11 │
- │                                          ┌────────┐ │ pid 26919  exploring │
- │                                          │········│ │                      │
- │                                          │········│ │ HP █████████ 105/105 │
- │                                          └+───────┘ │ XP ░░░░░░░░░      4% │
- │                                           ░         │                      │
- │                                           ░         │ atk 24        def 14 │
- │                                   ┌+──────+────┐    │ ) perf           +10 │
- │                                   │·······@····│    │ [ formal_proof    +8 │
- │                                   │············│    │ ! hotfix          x3 │
- │                                   │············│    │ * stars          492 │
- │                                   │············│    │                      │
- │                                   │············│    │ depth 10   kills 072 │
- │                                   └────────────┘    │                      │
- │                                                     │ in view        clear │
- │                                                     │                      │
+ │                                                     │ DAEMON #039   lvl 13 │
+ │                  ┌────────┐  ┌────────┐             │ pid 26919  deploying │
+ │                  │········│  │········│             │                      │
+ │                  │········│  │········│             │ HP █████████ 120/120 │
+ │   ┌─────┐        │········│  └@──────+┘  ┌───────┐  │ XP ███░░░░░░     32% │
+ │   │·····│        │········│   ░      ░   │·······│  │                      │
+ │   │·····+░░░░░░░ │········│   ░      ░░░░+·······│  │ atk 29        def 15 │
+ │   └+────┘      ░ └──+────+┘  ┌+─────┐    │·······│  │ ) rr             +13 │
+ │    ░           ░░   ░    ░   │······│    └───────┘  │ [ formal_proof    +8 │
+ │    ░            ░   ░    ░░░░+······│               │ ! hotfix          x3 │
+ │  ┌─+───┐       ┌+───+───┐    └──────┘               │ * stars          838 │
+ │  │·····│       │········│                           │                      │
+ │  │>····│       │········│                           │ depth 12   kills 101 │
+ │  │·····│       │········│                           │                      │
+ │  └─────┘       │········│                           │ in view        clear │
+ │                └────────┘                           │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /root 33% mapped · record depth 23 by #031 · 38 daemons lost               │
+ │ /dev/null/6a99 100% mapped · record depth 23 by #031 · 38 daemons lost     │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 054757  kill    squashed null_pointer · +18 xp
-@@ 054818  deploy  deployed → depth 10 /root @@
-! 054820  equip   formal_proof (+8 def) replaces fuzzer
-+ 054831  kill    squashed zombie_process · +35 xp · critical
-! 054831  lvlup   daemon reached lvl 11 · +7 max hp
-+ 054833  kill    squashed off_by_one · +12 xp
-+ 054834  loot    applied a spare hotfix on the spot
++ 055125  kill    squashed race_condition · +32 xp
+- 055126  hit     segfault hit for 21 · critical · hp 93/120
++ 055131  kill    squashed segfault · +80 xp
+# 055133  salvage scrapped a spare formal_proof for 35 stars
++ 055143  kill    squashed memory_leak · +27 xp
++ 055146  kill    squashed null_pointer · +21 xp
+# 055218  salvage scrapped a spare formal_proof for 35 stars
 ```
 
 </details>
