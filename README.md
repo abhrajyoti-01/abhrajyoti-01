@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=147" width="100%" alt="/dev/dungeon replay: daemon #39 at depth 17 /dev/null/81af, turns 55640 to 56040" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=148" width="100%" alt="/dev/dungeon replay: daemon #40 at depth 3 /usr/lib, turns 56040 to 56440" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#147</b> · rendered 2026-12-13 01:32 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#148</b> · rendered 2026-12-13 14:59 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 38 daemons lost · 3,007 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 39 daemons lost · 3,026 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#039` | depth 18 · `/dev/null/1fe6` | 16 | 156 | `segfault` | 2,884 turns |
 | `#038` | depth 20 · `/dev/null/5c55` | 18 | 181 | `segfault` | 2,815 turns |
 | `#037` | depth 20 · `/dev/null/5c55` | 18 | 180 | `segfault` | 2,766 turns |
 | `#036` | depth 5 · `/proc` | 5 | 29 | `deadlock` | 754 turns |
 | `#035` | depth 5 · `/proc` | 5 | 24 | `deadlock` | 629 turns |
-| `#034` | depth 6 · `/sys` | 7 | 39 | `segfault` | 925 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #039 · depth 17 /dev/null/81af · turn 056040 @@
+@@ /dev/dungeon · daemon #040 · depth 03 /usr/lib · turn 056440 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #039   lvl 16 │
- │                ┌─────────┐                          │ pid 26919    looting │
- │                │········!│        ┌────────────┐    │                      │
- │                │·········│        │············│    │ HP █████░░░░  84/143 │
- │                +···@·····│        │············│    │ XP ██░░░░░░░     27% │
- │                └───+─────┘        │············│    │                      │
- │                    ░              │············│    │ atk 35        def 17 │
- │                    ░      ░░░░░░░░+············│    │ ) ebpf           +16 │
- │                    ░      ░       └──────────+─┘    │ [ formal_proof    +8 │
- │                  ┌─+──────+┐                 ░      │ ! hotfix          x3 │
- │                  │·········│                 ░      │ * stars         1649 │
- │                  │·········│                 ░      │                      │
- │                  │·········│             ┌───+─┐    │ depth 17   kills 146 │
- │                  │·········│             │·····│    │                      │
- │                  └─────────┘             │·····│    │ in view        clear │
- │                                          └─────┘    │                      │
+ │                                                     │ DAEMON #040   lvl 02 │
+ │                        ┌──────┐                     │ pid 28511  exploring │
+ │                        │······+                     │                      │
+ │                        +·@····│                     │ HP █████████   38/38 │
+ │                        │······│                     │ XP ████████░     88% │
+ │                        └──+───┘                     │                      │
+ │                           ░                         │ atk 09        def 02 │
+ │                           ░                         │ ) gdb             +4 │
+ │                        ┌──+────┐                    │ [ no_tests        +0 │
+ │                        │·······│                    │ ! hotfix          x3 │
+ │                        │·······│                    │ * stars           30 │
+ │                        │·······│                    │                      │
+ │                        └───────┘                    │ depth 03   kills 009 │
+ │                                                     │                      │
+ │                                                     │ in view        clear │
+ │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev/null/81af 70% mapped · record depth 23 by #031 · 38 daemons lost      │
+ │ /usr/lib 27% mapped · record depth 23 by #031 · 39 daemons lost            │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 055980  kill    squashed race_condition · +41 xp
-+ 055982  kill    squashed race_condition · +41 xp
-+ 055986  kill    squashed memory_leak · +34 xp
-+ 055990  loot    stashed a hotfix (3/3)
-- 056023  hit     null_pointer hit for 23 · critical · hp 72/143
-+ 056024  kill    squashed null_pointer · +27 xp
-# 056032  salvage scrapped a spare formal_proof for 35 stars
+# 056374  salvage scrapped a spare gdb for 15 stars
++ 056390  kill    squashed off_by_one · +6 xp
++ 056391  kill    squashed off_by_one · +6 xp
++ 056392  kill    squashed bug · +3 xp
++ 056413  loot    applied a spare hotfix on the spot
+@@ 056427  deploy  deployed → depth 03 /usr/lib @@
++ 056430  loot    applied a spare hotfix on the spot
 ```
 
 </details>
