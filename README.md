@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=150" width="100%" alt="/dev/dungeon replay: daemon #41 at depth 6 /sys, turns 56840 to 57240" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=151" width="100%" alt="/dev/dungeon replay: daemon #42 at depth 1 /home, turns 57240 to 57640" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#150</b> · rendered 2026-12-14 23:24 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#151</b> · rendered 2026-12-15 17:01 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 40 daemons lost · 3,070 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 41 daemons lost · 3,088 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#041` | depth 8 · `/boot` | 9 | 53 | `segfault` | 1,001 turns |
 | `#040` | depth 4 · `/var/log` | 4 | 17 | `zombie_process` | 451 turns |
 | `#039` | depth 18 · `/dev/null/1fe6` | 16 | 156 | `segfault` | 2,884 turns |
 | `#038` | depth 20 · `/dev/null/5c55` | 18 | 181 | `segfault` | 2,815 turns |
 | `#037` | depth 20 · `/dev/null/5c55` | 18 | 180 | `segfault` | 2,766 turns |
-| `#036` | depth 5 · `/proc` | 5 | 29 | `deadlock` | 754 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #041 · depth 06 /sys · turn 057240 @@
+@@ /dev/dungeon · daemon #042 · depth 01 /home · turn 057640 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #041   lvl 07 │
- │  ┌──────┐                                           │ pid 18017  exploring │
- │  │······│                                           │                      │
- │  │··>···│          ┌────────────┐                   │ HP █████████   77/80 │
- │  │······│          │············+                   │ XP ████████░     93% │
- │  └─────+┘          │············│                   │                      │
- │        ░           │············│                   │ atk 20        def 07 │
- │        ░           └+────────+──┘                   │ ) perf           +10 │
- │   ┌────+───┐        ░                               │ [ type_system     +3 │
- │   │········│        ░                               │ ! hotfix          x1 │
- │   │········│        ░                               │ * stars          249 │
- │   │········│        ░                               │                      │
- │   │········│    ┌───@───┐                           │ depth 06   kills 036 │
- │   │········+░░░░+·······│                           │                      │
- │   └────────┘    │·······│                           │ in view        clear │
- │                 └───────┘                           │                      │
+ │                                                     │ DAEMON #042   lvl 01 │
+ │                                                     │ pid 7832   exploring │
+ │                                                     │                      │
+ │                                                     │ HP █████████   30/30 │
+ │                                                     │ XP ████░░░░░     41% │
+ │      ─+─         ┌──────┐                           │                      │
+ │       @          │······│                           │ atk 04        def 02 │
+ │       ░░░░░░░░░░░+······│                           │ ) printf          +0 │
+ │       ░          └─────+┘                           │ [ linter          +1 │
+ │                        ░░                           │ ! hotfix          x1 │
+ │                        ░                            │ * stars            6 │
+ │                  ┌─────+───┐                        │                      │
+ │                  │·········│                        │ depth 01   kills 001 │
+ │                  │·········│                        │                      │
+ │                  │·········│                        │ in view        clear │
+ │                  └─────────┘                        │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /sys 67% mapped · record depth 23 by #031 · 40 daemons lost                │
+ │ /home 35% mapped · record depth 23 by #031 · 41 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 057184  kill    squashed segfault · +53 xp
-! 057194  heal    applied a hotfix · +37 hp
-# 057195  revive  zombie_process re-parented to init · back for more
-+ 057197  kill    squashed zombie_process · +26 xp
-# 057198  blink   heisenbug moved when observed
-+ 057204  kill    squashed heisenbug · +35 xp
-+ 057214  loot    stashed a hotfix (1/3)
+- 057605  hit     segfault hit for 18 · critical · hp 24/95
+- 057606  hit     segfault hit for 18 · critical · hp 6/95
+- 057607  exit    daemon #41 killed by segfault in /boot · exit 139 SIGSEGV
+# 057607  fork    daemon #42 spawned in /home · pid 7832
++ 057618  loot    collected 6 stars
++ 057620  kill    squashed off_by_one · +5 xp
+! 057624  equip   linter (+1 def) replaces no_tests
 ```
 
 </details>
