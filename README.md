@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=153" width="100%" alt="/dev/dungeon replay: daemon #42 at depth 7 /dev, turns 58040 to 58440" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=154" width="100%" alt="/dev/dungeon replay: daemon #42 at depth 10 /root, turns 58440 to 58840" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#153</b> · rendered 2026-12-16 18:53 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#154</b> · rendered 2026-12-17 00:53 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 41 daemons lost · 3,133 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 41 daemons lost · 3,161 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #042 · depth 07 /dev · turn 058440 @@
+@@ /dev/dungeon · daemon #042 · depth 10 /root · turn 058840 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #042   lvl 08 │
- │           ┌───────────┐                 ┌────────┐  │ pid 7832    fighting │
- │           │···········│                 │········│  │                      │
- │           │···········│                 │········│  │ HP █████░░░░   46/81 │
- │           └+─────────+┘      ░░░░░░░░░░░+········│  │ XP ██████░░░     70% │
- │            ░         ░       ░          └───────+┘  │                      │
- │            ░         ░       ░                  ░   │ atk 21        def 09 │
- │  ┌─────────+┐    ┌───+───────+┐                 ░   │ ) perf           +10 │
- │  │··········│    │············│         ┌───────@─┐ │ [ ci_pipeline     +4 │
- │  │··········│    │············│         │···zS·HH·│ │ ! hotfix          x3 │
- │  │··········│    └────────────┘         │·········│ │ * stars          328 │
- │  │··········│                           │>········│ │                      │
- │  └──────────┘                           └─────────┘ │ depth 07   kills 046 │
- │                                                     │                      │
- │                                                     │ in view            4 │
- │                                                     │ H heisenbug      ██░ │
- │                                                     │ H heisenbug      ███ │
+ │                                                     │ DAEMON #042   lvl 11 │
+ │                                                     │ pid 7832    fighting │
+ │   ┌─────────┐                    ┌──────┐           │                      │
+ │   │·········│                    │······│           │ HP ████████░  95/102 │
+ │   │·········│                    │·····)+           │ XP █░░░░░░░░      8% │
+ │   │·········│                    │······│           │                      │
+ │   │·········│  ┌────────┐        │··@nS·│           │ atk 27        def 12 │
+ │   └────+────┘  │········│        └+─────┘           │ ) rr             +13 │
+ │        ░     ░░+········+░░░░░    ░                 │ [ fuzzer          +6 │
+ │        ░     ░ └────────┘    ░    ░                 │ ! hotfix          x2 │
+ │        ░     ░               ░    ░                 │ * stars          676 │
+ │        ░     ░              ┌+────+────┐            │                      │
+ │      ┌─+─────+──┐           │··········│            │ depth 10   kills 074 │
+ │      │··········│           │··········│            │                      │
+ │      │··········│           │··········│            │ in view            2 │
+ │      └──────────┘           └──────────┘            │ n null_pointer   █░░ │
+ │                                                     │ S segfault       ███ │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev 100% mapped · record depth 23 by #031 · 41 daemons lost               │
+ │ /root 83% mapped · record depth 23 by #031 · 41 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 058363  loot    stashed a hotfix (3/3)
-+ 058370  kill    squashed segfault · +57 xp
-+ 058372  kill    squashed memory_leak · +19 xp · critical
-+ 058375  kill    squashed segfault · +57 xp · critical
-# 058426  revive  zombie_process re-parented to init · back for more
-+ 058428  kill    squashed zombie_process · +29 xp
-+ 058439  kill    squashed zombie_process · +29 xp
+# 058756  salvage scrapped a spare rr for 35 stars
++ 058777  kill    squashed zombie_process · +35 xp
++ 058778  loot    collected 90 stars
++ 058779  loot    collected 60 stars
+- 058823  hit     segfault hit for 19 · critical · hp 77/96
++ 058827  kill    squashed segfault · +70 xp
+! 058827  lvlup   daemon reached lvl 11 · +6 max hp
 ```
 
 </details>
@@ -283,7 +283,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 <sub>Regenerated every 30 minutes from the GitHub API by <a href=".github/scripts/update-readme.js"><code>update-readme.js</code></a>.</sub>
 
 <!-- GH:STATS:START -->
-<table align="center"><tr><td align="center" width="25%"><strong>34</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>9</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>196</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>142</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
+<table align="center"><tr><td align="center" width="25%"><strong>35</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>9</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>198</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>143</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
 <!-- GH:STATS:END -->
 
 <!-- GH:LANGUAGES:START -->
@@ -291,15 +291,16 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 
 | Rank | Language | Share |
 | :-: | :-- | :-: |
-| **01** | `C` | **29.3%** |
-| **02** | `Python` | **20.5%** |
-| **03** | `TypeScript` | **18.1%** |
-| **04** | `JavaScript` | **16.1%** |
-| **05** | `PHP` | **10.3%** |
-| **06** | `Go` | **3.5%** |
+| **01** | `C` | **28.2%** |
+| **02** | `Python` | **22.0%** |
+| **03** | `TypeScript` | **17.5%** |
+| **04** | `JavaScript` | **15.6%** |
+| **05** | `PHP` | **9.9%** |
+| **06** | `Go` | **3.4%** |
 | **07** | `Rust` | **1.7%** |
+| **08** | `Jupyter Notebook` | **1.3%** |
 
-<img src="assets/lang-dist.svg" width="100%" alt="Byte-weighted language distribution — C 29.3%, Python 20.5%, TypeScript 18.1%, JavaScript 16.1%, PHP 10.3%, Go 3.5%, Rust 1.7%"/>
+<img src="assets/lang-dist.svg" width="100%" alt="Byte-weighted language distribution — C 28.2%, Python 22.0%, TypeScript 17.5%, JavaScript 15.6%, PHP 9.9%, Go 3.4%, Rust 1.7%, Jupyter Notebook 1.3%"/>
 
 <sub>Plus 3 additional languages.</sub>
 <!-- GH:LANGUAGES:END -->
@@ -313,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 18 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/QuizGame"><strong>QuizGame</strong></a><br /><sub>React 18 + Vite quiz app with 1,009 questions across 20 topics — Python standard-li…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 6 hours ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 19 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
