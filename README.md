@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=171" width="100%" alt="/dev/dungeon replay: daemon #49 at depth 2 /usr/src, turns 65240 to 65640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=172" width="100%" alt="/dev/dungeon replay: daemon #49 at depth 5 /proc, turns 65640 to 66040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#171</b> · rendered 2026-12-20 14:25 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#172</b> · rendered 2026-12-20 18:48 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 48 daemons lost · 3,512 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 48 daemons lost · 3,528 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #049 · depth 02 /usr/src · turn 065640 @@
+@@ /dev/dungeon · daemon #049 · depth 05 /proc · turn 066040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #049   lvl 02 │
- │                 ┌─────────┐  ┌──────────┐           │ pid 11782  exploring │
- │                 │·········│  │··········│           │                      │
- │            ░░░░░+·········│  │··········│           │ HP █████████   38/38 │
- │            ░    └────────+┘  └+─────────┘           │ XP ██████░░░     65% │
- │       ┌────+┐            ░    ░                     │                      │
- │       │·····│            ░░░░░░░░░░░░░░░░░          │ atk 09        def 04 │
- │       │·····│            ░               ░          │ ) gdb             +4 │
- │       └───+─┘                            ░          │ [ unit_tests      +2 │
- │           ░                              ░          │ ! hotfix          x3 │
- │           ░                              ░    ░     │ * stars           48 │
- │           ░                             ┌+────@───┐ │                      │
- │     ┌─────+─┐                           │·········│ │ depth 02   kills 006 │
- │     │·······│                           │·········│ │                      │
- │     │·······│                           └─────────┘ │ in view        clear │
- │     └───────┘                                       │                      │
+ │                                                     │ DAEMON #049   lvl 04 │
+ │                                                     │ pid 11782    looting │
+ │                                                     │                      │
+ │                                                     │ HP █████████   52/52 │
+ │                                       ┌+───────┐    │ XP █████████     99% │
+ │                                       │········│    │                      │
+ │                                       │?@······│    │ atk 13        def 06 │
+ │                                       │········│    │ ) strace          +6 │
+ │                                       │········│    │ [ type_system     +3 │
+ │                                       │········│    │ ! hotfix          x3 │
+ │                                       └────────┘    │ * stars          229 │
+ │                                                     │                      │
+ │                                                     │ depth 05   kills 022 │
+ │                                                     │                      │
+ │                                                     │ in view        clear │
+ │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /usr/src 70% mapped · record depth 23 by #031 · 48 daemons lost            │
+ │ /proc 22% mapped · record depth 23 by #031 · 48 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 065521  kill    squashed off_by_one · +5 xp
-# 065541  salvage scrapped a spare gdb for 15 stars
-@@ 065553  deploy  deployed → depth 02 /usr/src @@
-+ 065556  loot    collected 16 stars
-+ 065581  kill    squashed off_by_one · +6 xp
-+ 065599  kill    squashed null_pointer · +9 xp
-# 065607  salvage scrapped a spare linter for 10 stars
++ 065949  kill    squashed zombie_process · +22 xp
++ 065950  loot    collected 16 stars
++ 065954  loot    stashed a hotfix (3/3)
++ 065998  kill    squashed null_pointer · +12 xp · critical
++ 066027  kill    squashed memory_leak · +15 xp
+@@ 066035  deploy  deployed → depth 05 /proc @@
+! 066037  equip   strace (+6 atk) replaces gdb
 ```
 
 </details>
