@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=169" width="100%" alt="/dev/dungeon replay: daemon #47 at depth 6 /sys, turns 64440 to 64840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=170" width="100%" alt="/dev/dungeon replay: daemon #48 at depth 4 /var/log, turns 64840 to 65240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#169</b> · rendered 2026-12-20 01:51 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#170</b> · rendered 2026-12-20 07:58 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 46 daemons lost · 3,471 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 47 daemons lost · 3,492 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#047` | depth 6 · `/sys` | 7 | 34 | `segfault` | 774 turns |
 | `#046` | depth 7 · `/dev` | 8 | 40 | `segfault` | 990 turns |
 | `#045` | depth 8 · `/boot` | 9 | 54 | `segfault` | 1,174 turns |
 | `#044` | depth 9 · `/etc/init.d` | 10 | 68 | `segfault` | 1,333 turns |
 | `#043` | depth 5 · `/proc` | 5 | 28 | `deadlock` | 562 turns |
-| `#042` | depth 18 · `/dev/null/1fe6` | 16 | 161 | `race_condition` | 2,402 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #047 · depth 06 /sys · turn 064840 @@
+@@ /dev/dungeon · daemon #048 · depth 04 /var/log · turn 065240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #047   lvl 07 │
- │                 ┌───────────┐                       │ pid 20797   fighting │
- │                 │···········│                       │                      │
- │                 │···········+                       │ HP ████░░░░░   32/72 │
- │             ░░░░+···········│                       │ XP ░░░░░░░░░      3% │
- │             ░   └─────────+─┘                       │                      │
- │        ┌────+┐            ░                         │ atk 18        def 06 │
- │        │·····│            ░                         │ ) valgrind        +8 │
- │        │·····│          ┌─+───┐                     │ [ unit_tests      +2 │
- │        │·····│          │·@zH·│                     │ ! hotfix          x0 │
- │        │·····│          │)S··?│                     │ * stars          164 │
- │        │·····│          └─────┘                     │                      │
- │        └─────┘                                      │ depth 06   kills 033 │
+ │                                                     │ DAEMON #048   lvl 04 │
+ │                                     ┌──────────┐    │ pid 15508   fighting │
+ │     ┌───────────┐                   │··········│    │                      │
+ │     │···········│            ░░░░░░░+··········│    │ HP █████░░░░   29/53 │
+ │     │?··········│    ┌─────┐ ░      └──────+───┘    │ XP ██████░░░     61% │
+ │     │·······r@··+░░░░+·····+░░             ░        │                      │
+ │     │··········!│    │·····│               ░        │ atk 09        def 05 │
+ │     └+──────────┘    └────+┘              ┌+──────┐ │ ) grep            +2 │
+ │                           ░               │·······│ │ [ unit_tests      +2 │
+ │                           ░               │·······│ │ ! hotfix          x2 │
+ │                       ┌───+───┐           │·······│ │ * stars           50 │
+ │                       │·······│           │·······│ │                      │
+ │                       │·······│           └───────┘ │ depth 04   kills 020 │
+ │                       └───────┘                     │                      │
+ │                                                     │ in view            1 │
+ │                                                     │ r race_condition ██░ │
  │                                                     │                      │
- │                                                     │ in view            3 │
- │                                                     │ S segfault       ███ │
- │                                                     │ z zombie_process ██░ │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /sys 63% mapped · record depth 23 by #031 · 46 daemons lost                │
+ │ /var/log 84% mapped · record depth 23 by #031 · 47 daemons lost            │
  └────────────────────────────────────────────────────────────────────────────┘
-@@ 064789  deploy  deployed → depth 06 /sys @@
-+ 064805  kill    squashed off_by_one · +9 xp
-- 064806  hit     race_condition hit for 10 · critical · hp 43/66
-+ 064807  kill    squashed race_condition · +21 xp
-! 064807  lvlup   daemon reached lvl 7 · +6 max hp
-+ 064811  loot    collected 18 stars
-# 064839  blink   heisenbug moved when observed
++ 065184  kill    squashed null_pointer · +12 xp
++ 065187  kill    squashed race_condition · +17 xp
++ 065209  kill    squashed race_condition · +17 xp
+! 065217  heal    applied a hotfix · +27 hp
++ 065218  kill    squashed bug · +4 xp
++ 065220  kill    squashed off_by_one · +7 xp
+- 065239  hit     race_condition hit for 8 · critical · hp 36/53
 ```
 
 </details>
@@ -314,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 3 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 22 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 4 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 22 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
