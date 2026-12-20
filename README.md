@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=170" width="100%" alt="/dev/dungeon replay: daemon #48 at depth 4 /var/log, turns 64840 to 65240" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=171" width="100%" alt="/dev/dungeon replay: daemon #49 at depth 2 /usr/src, turns 65240 to 65640" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#170</b> · rendered 2026-12-20 07:58 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#171</b> · rendered 2026-12-20 14:25 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 47 daemons lost · 3,492 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 48 daemons lost · 3,512 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#048` | depth 6 · `/sys` | 7 | 34 | `segfault` | 616 turns |
 | `#047` | depth 6 · `/sys` | 7 | 34 | `segfault` | 774 turns |
 | `#046` | depth 7 · `/dev` | 8 | 40 | `segfault` | 990 turns |
 | `#045` | depth 8 · `/boot` | 9 | 54 | `segfault` | 1,174 turns |
 | `#044` | depth 9 · `/etc/init.d` | 10 | 68 | `segfault` | 1,333 turns |
-| `#043` | depth 5 · `/proc` | 5 | 28 | `deadlock` | 562 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #048 · depth 04 /var/log · turn 065240 @@
+@@ /dev/dungeon · daemon #049 · depth 02 /usr/src · turn 065640 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #048   lvl 04 │
- │                                     ┌──────────┐    │ pid 15508   fighting │
- │     ┌───────────┐                   │··········│    │                      │
- │     │···········│            ░░░░░░░+··········│    │ HP █████░░░░   29/53 │
- │     │?··········│    ┌─────┐ ░      └──────+───┘    │ XP ██████░░░     61% │
- │     │·······r@··+░░░░+·····+░░             ░        │                      │
- │     │··········!│    │·····│               ░        │ atk 09        def 05 │
- │     └+──────────┘    └────+┘              ┌+──────┐ │ ) grep            +2 │
- │                           ░               │·······│ │ [ unit_tests      +2 │
- │                           ░               │·······│ │ ! hotfix          x2 │
- │                       ┌───+───┐           │·······│ │ * stars           50 │
- │                       │·······│           │·······│ │                      │
- │                       │·······│           └───────┘ │ depth 04   kills 020 │
- │                       └───────┘                     │                      │
- │                                                     │ in view            1 │
- │                                                     │ r race_condition ██░ │
+ │                                                     │ DAEMON #049   lvl 02 │
+ │                 ┌─────────┐  ┌──────────┐           │ pid 11782  exploring │
+ │                 │·········│  │··········│           │                      │
+ │            ░░░░░+·········│  │··········│           │ HP █████████   38/38 │
+ │            ░    └────────+┘  └+─────────┘           │ XP ██████░░░     65% │
+ │       ┌────+┐            ░    ░                     │                      │
+ │       │·····│            ░░░░░░░░░░░░░░░░░          │ atk 09        def 04 │
+ │       │·····│            ░               ░          │ ) gdb             +4 │
+ │       └───+─┘                            ░          │ [ unit_tests      +2 │
+ │           ░                              ░          │ ! hotfix          x3 │
+ │           ░                              ░    ░     │ * stars           48 │
+ │           ░                             ┌+────@───┐ │                      │
+ │     ┌─────+─┐                           │·········│ │ depth 02   kills 006 │
+ │     │·······│                           │·········│ │                      │
+ │     │·······│                           └─────────┘ │ in view        clear │
+ │     └───────┘                                       │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /var/log 84% mapped · record depth 23 by #031 · 47 daemons lost            │
+ │ /usr/src 70% mapped · record depth 23 by #031 · 48 daemons lost            │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 065184  kill    squashed null_pointer · +12 xp
-+ 065187  kill    squashed race_condition · +17 xp
-+ 065209  kill    squashed race_condition · +17 xp
-! 065217  heal    applied a hotfix · +27 hp
-+ 065218  kill    squashed bug · +4 xp
-+ 065220  kill    squashed off_by_one · +7 xp
-- 065239  hit     race_condition hit for 8 · critical · hp 36/53
++ 065521  kill    squashed off_by_one · +5 xp
+# 065541  salvage scrapped a spare gdb for 15 stars
+@@ 065553  deploy  deployed → depth 02 /usr/src @@
++ 065556  loot    collected 16 stars
++ 065581  kill    squashed off_by_one · +6 xp
++ 065599  kill    squashed null_pointer · +9 xp
+# 065607  salvage scrapped a spare linter for 10 stars
 ```
 
 </details>
