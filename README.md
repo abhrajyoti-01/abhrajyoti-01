@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=175" width="100%" alt="/dev/dungeon replay: daemon #49 at depth 14 /dev/null/a708, turns 66840 to 67240" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=176" width="100%" alt="/dev/dungeon replay: daemon #50 at depth 1 /home, turns 67240 to 67640" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#175</b> · rendered 2026-12-21 07:51 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#176</b> · rendered 2026-12-21 17:51 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 48 daemons lost · 3,617 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 49 daemons lost · 3,646 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#049` | depth 16 · `/dev/null/e377` | 16 | 137 | `segfault` | 2,110 turns |
 | `#048` | depth 6 · `/sys` | 7 | 34 | `segfault` | 616 turns |
 | `#047` | depth 6 · `/sys` | 7 | 34 | `segfault` | 774 turns |
 | `#046` | depth 7 · `/dev` | 8 | 40 | `segfault` | 990 turns |
 | `#045` | depth 8 · `/boot` | 9 | 54 | `segfault` | 1,174 turns |
-| `#044` | depth 9 · `/etc/init.d` | 10 | 68 | `segfault` | 1,333 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #049 · depth 14 /dev/null/a708 · turn 067240 @@
+@@ /dev/dungeon · daemon #050 · depth 01 /home · turn 067640 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #049   lvl 13 │
- │                             ┌───────┐               │ pid 11782  exploring │
- │                             │·······│               │                      │
- │                             │·······│               │ HP █████████ 108/111 │
- │                             │·······│               │ XP █████████     96% │
- │                             │·······│               │                      │
- │                             │·······│               │ atk 32        def 15 │
- │                             └──+────┘               │ ) ebpf           +16 │
- │                                ░                    │ [ formal_proof    +8 │
- │                                @                    │ ! hotfix          x2 │
- │                               ─+─                   │ * stars         1474 │
- │                                                     │                      │
- │                                                     │ depth 14   kills 111 │
- │                                                     │                      │
- │                                                     │ in view        clear │
+ │                                                     │ DAEMON #050   lvl 01 │
+ │    ┌─────┐                                          │ pid 1578    fighting │
+ │    │···*·│                  ┌────────┐              │                      │
+ │    │·····│                  │········│              │ HP █████████   29/30 │
+ │    │····!│                  │········│  ┌────────┐  │ XP ███████░░     75% │
+ │    │····@│        ┌─────┐   │········│  │········│  │                      │
+ │    │·····+░░░░░░░░+·····+░░░+········│  │········│  │ atk 04        def 01 │
+ │    └+────┘        │·····│   └───────+┘░░+········│  │ ) printf          +0 │
+ │                   │·····│           ░ ░ └────────┘  │ [ no_tests        +0 │
+ │                   │·····│           ░░░             │ ! hotfix          x2 │
+ │                   │·····│           ░               │ * stars            9 │
+ │                   └─────┘        ┌──+────┐          │                      │
+ │                                  │·······│          │ depth 01   kills 003 │
+ │                                  │·······│          │                      │
+ │                                  └───────┘          │ in view        clear │
  │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev/null/a708 19% mapped · record depth 23 by #031 · 48 daemons lost      │
+ │ /home 91% mapped · record depth 23 by #031 · 49 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-- 067198  hit     segfault hit for 23 · critical · hp 42/111
-! 067200  heal    applied a hotfix · +50 hp
-- 067200  hit     segfault hit for 23 · critical · hp 63/111
-+ 067202  kill    squashed segfault · +84 xp
-# 067207  salvage scrapped a spare formal_proof for 35 stars
-@@ 067229  deploy  deployed → depth 14 /dev/null/a708 @@
-+ 067232  loot    stashed a hotfix (2/3)
+- 067568  exit    daemon #49 killed by segfault in /dev/null/e377 · exit 139 SIGSEGV
+# 067568  fork    daemon #50 spawned in /home · pid 1578
++ 067577  loot    collected 9 stars
++ 067591  kill    squashed bug · +3 xp
++ 067620  loot    stashed a hotfix (2/3)
++ 067638  kill    squashed bug · +3 xp
++ 067640  kill    squashed bug · +3 xp
 ```
 
 </details>
