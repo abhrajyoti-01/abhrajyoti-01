@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=179" width="100%" alt="/dev/dungeon replay: daemon #50 at depth 8 /boot, turns 68440 to 68840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=180" width="100%" alt="/dev/dungeon replay: daemon #51 at depth 4 /var/log, turns 68840 to 69240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#179</b> · rendered 2026-12-22 14:56 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#180</b> · rendered 2026-12-22 20:49 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 49 daemons lost · 3,699 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 50 daemons lost · 3,720 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#050` | depth 8 · `/boot` | 9 | 57 | `segfault` | 1,277 turns |
 | `#049` | depth 16 · `/dev/null/e377` | 16 | 137 | `segfault` | 2,110 turns |
 | `#048` | depth 6 · `/sys` | 7 | 34 | `segfault` | 616 turns |
 | `#047` | depth 6 · `/sys` | 7 | 34 | `segfault` | 774 turns |
 | `#046` | depth 7 · `/dev` | 8 | 40 | `segfault` | 990 turns |
-| `#045` | depth 8 · `/boot` | 9 | 54 | `segfault` | 1,174 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #050 · depth 08 /boot · turn 068840 @@
+@@ /dev/dungeon · daemon #051 · depth 04 /var/log · turn 069240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #050   lvl 09 │
- │                                                     │ pid 1578    fighting │
- │                                            ┌─────┐  │                      │
- │                 ┌───────┐                  │·····│  │ HP ██░░░░░░░   22/90 │
- │                 │·······│                  │·····│  │ XP ██████░░░     70% │
- │ ┌────────┐   ░░░+·······+░░░             ░░+·····│  │                      │
- │ │·····*·r│   ░  └───────┘  ░ ┌─────────┐ ░ └─────┘  │ atk 22        def 09 │
- │ │····>··H│   ░             ░░+·········+░░          │ ) perf           +10 │
- │ │···)··SS@░░░░               │·········│            │ [ ci_pipeline     +4 │
- │ └────────┘   ░               │·········│            │ ! hotfix          x0 │
- │              ░               └─────────┘            │ * stars          423 │
- │             ┌+─────────┐                            │                      │
- │             │··········│                            │ depth 08   kills 056 │
- │             │··········│                            │                      │
- │             │··········│                            │ in view            4 │
- │             └──────────┘                            │ S segfault       █░░ │
- │                                                     │ H heisenbug      ██░ │
+ │                                                     │ DAEMON #051   lvl 04 │
+ │     ┌──────────┐                                    │ pid 10079   fighting │
+ │     │··········│                                    │                      │
+ │     │··········│                         ┌────────┐ │ HP █████░░░░   26/52 │
+ │     └─+────────┘                         │········│ │ XP ████████░     88% │
+ │       ░                    ┌───────┐     │········│ │                      │
+ │       ░░░░░░░░░░           │·······│     │········│ │ atk 11        def 05 │
+ │       ░        ░ ┌─────┐   │·······│   ░░+·······>│ │ ) gdb             +4 │
+ │ ┌─────+────┐   ░░+·····│   │·······│   ░ └────────┘ │ [ unit_tests      +2 │
+ │ │··········│     │·····│   │·······+░░░░            │ ! hotfix          x3 │
+ │ │··········│     │·····+░░░+·······│   ░            │ * stars          119 │
+ │ │··········│     │·····│   └───────┘  ┌+────┐       │                      │
+ │ └──────────┘     └─────┘              │@xz)·│       │ depth 04   kills 020 │
+ │                                       │·!···│       │                      │
+ │                                       └─────┘       │ in view            2 │
+ │                                                     │ x off_by_one     ███ │
+ │                                                     │ z zombie_process ███ │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /boot 100% mapped · record depth 23 by #031 · 49 daemons lost              │
+ │ /var/log 100% mapped · record depth 23 by #031 · 50 daemons lost           │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 068817  kill    squashed heisenbug · +41 xp
-+ 068820  kill    squashed null_pointer · +16 xp · critical
-# 068830  blink   heisenbug moved when observed
-! 068833  heal    applied a hotfix · +41 hp
-# 068834  revive  zombie_process re-parented to init · back for more
-- 068834  hit     zombie_process hit for 14 · critical · hp 54/90
-+ 068836  kill    squashed zombie_process · +31 xp
+# 069200  salvage scrapped a spare unit_tests for 15 stars
+# 069206  salvage scrapped a spare gdb for 15 stars
+- 069222  hit     race_condition hit for 8 · critical · hp 43/52
++ 069225  kill    squashed race_condition · +17 xp
+! 069226  docs    read the docs · +24 xp
++ 069237  kill    squashed null_pointer · +12 xp
++ 069240  kill    squashed bug · +4 xp
 ```
 
 </details>
