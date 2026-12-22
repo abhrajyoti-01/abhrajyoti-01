@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=176" width="100%" alt="/dev/dungeon replay: daemon #50 at depth 1 /home, turns 67240 to 67640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=177" width="100%" alt="/dev/dungeon replay: daemon #50 at depth 3 /usr/lib, turns 67640 to 68040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#176</b> · rendered 2026-12-21 17:51 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#177</b> · rendered 2026-12-22 00:26 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 49 daemons lost · 3,646 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 49 daemons lost · 3,658 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #050 · depth 01 /home · turn 067640 @@
+@@ /dev/dungeon · daemon #050 · depth 03 /usr/lib · turn 068040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #050   lvl 01 │
- │    ┌─────┐                                          │ pid 1578    fighting │
- │    │···*·│                  ┌────────┐              │                      │
- │    │·····│                  │········│              │ HP █████████   29/30 │
- │    │····!│                  │········│  ┌────────┐  │ XP ███████░░     75% │
- │    │····@│        ┌─────┐   │········│  │········│  │                      │
- │    │·····+░░░░░░░░+·····+░░░+········│  │········│  │ atk 04        def 01 │
- │    └+────┘        │·····│   └───────+┘░░+········│  │ ) printf          +0 │
- │                   │·····│           ░ ░ └────────┘  │ [ no_tests        +0 │
- │                   │·····│           ░░░             │ ! hotfix          x2 │
- │                   │·····│           ░               │ * stars            9 │
- │                   └─────┘        ┌──+────┐          │                      │
- │                                  │·······│          │ depth 01   kills 003 │
- │                                  │·······│          │                      │
- │                                  └───────┘          │ in view        clear │
- │                                                     │                      │
+ │                                                     │ DAEMON #050   lvl 03 │
+ │                            ┌────────────┐  ┌──────┐ │ pid 1578   deploying │
+ │          ┌─────┐           │············│  │······│ │                      │
+ │          │·····│           │············│  │······│ │ HP █████████   43/43 │
+ │       ░░░+·····│           │············│  │······│ │ XP ███████░░     72% │
+ │       ░  └────+┘           └─────+──────┘  └+─────┘ │                      │
+ │       @       ░                  ░          ░       │ atk 10        def 02 │
+ │       ░       ░                  ░░░░░░░░░░░░       │ ) gdb             +4 │
+ │       ░    ┌──+─────────┐        ░        ░         │ [ no_tests        +0 │
+ │       ░    │············│  ┌─────+───┐   ┌+─────┐   │ ! hotfix          x3 │
+ │       ░    │············+░░+·········│   │······│   │ * stars          102 │
+ │       ░    └────────────┘  │·········│   │······│   │                      │
+ │  ┌────+┐                   │·········│   │······│   │ depth 03   kills 015 │
+ │  │·····│                   └─────────┘   │······│   │                      │
+ │  │··>··│                                 │······│   │ in view        clear │
+ │  └─────┘                                 └──────┘   │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /home 91% mapped · record depth 23 by #031 · 49 daemons lost               │
+ │ /usr/lib 100% mapped · record depth 23 by #031 · 49 daemons lost           │
  └────────────────────────────────────────────────────────────────────────────┘
-- 067568  exit    daemon #49 killed by segfault in /dev/null/e377 · exit 139 SIGSEGV
-# 067568  fork    daemon #50 spawned in /home · pid 1578
-+ 067577  loot    collected 9 stars
-+ 067591  kill    squashed bug · +3 xp
-+ 067620  loot    stashed a hotfix (2/3)
-+ 067638  kill    squashed bug · +3 xp
-+ 067640  kill    squashed bug · +3 xp
++ 067891  loot    collected 12 stars
++ 067941  loot    collected 15 stars
++ 067960  kill    squashed bug · +4 xp
++ 067961  kill    squashed bug · +4 xp
++ 067963  loot    collected 12 stars
++ 067974  kill    squashed bug · +4 xp
++ 067982  loot    collected 12 stars
 ```
 
 </details>
@@ -314,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 5 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 23 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 5 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 24 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/ai-storyboarding"><strong>ai-storyboarding</strong></a><br /><sub>Turn one story idea into a cinematic storyboard: AI-written narrative beats plus a…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/StorageCleaner"><strong>StorageCleaner</strong></a><br /><sub>AI-assisted Windows disk cleanup: caches, crash dumps, old Windows files + power-th…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
