@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=192" width="100%" alt="/dev/dungeon replay: daemon #54 at depth 19 /dev/null/be1e, turns 73640 to 74040" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=193" width="100%" alt="/dev/dungeon replay: daemon #55 at depth 2 /usr/src, turns 74040 to 74440" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#192</b> · rendered 2026-12-25 21:34 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#193</b> · rendered 2026-12-26 01:43 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 53 daemons lost · 3,968 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 54 daemons lost · 3,985 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#054` | depth 19 · `/dev/null/be1e` | 17 | 171 | `zombie_process` | 3,016 turns |
 | `#053` | depth 5 · `/proc` | 5 | 24 | `deadlock` | 711 turns |
 | `#052` | depth 5 · `/proc` | 5 | 28 | `deadlock` | 639 turns |
 | `#051` | depth 8 · `/boot` | 9 | 53 | `segfault` | 921 turns |
 | `#050` | depth 8 · `/boot` | 9 | 57 | `segfault` | 1,277 turns |
-| `#049` | depth 16 · `/dev/null/e377` | 16 | 137 | `segfault` | 2,110 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #054 · depth 19 /dev/null/be1e · turn 074040 @@
+@@ /dev/dungeon · daemon #055 · depth 02 /usr/src · turn 074440 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #054   lvl 17 │
- │                                                     │ pid 10502  exploring │
- │              ┌────────┐                             │                      │
- │              │········│      ┌─────────┐            │ HP ████████░ 133/144 │
- │              │········│      │·········│            │ XP █░░░░░░░░      9% │
- │              └──+─────┘      │········@│            │                      │
- │                 ░            │·········+            │ atk 36        def 17 │
- │                 ░░░░░░░░░░░░░+·········│            │ ) ebpf           +16 │
- │                 ░        ░   └─────────┘            │ [ formal_proof    +8 │
- │                                                     │ ! hotfix          x1 │
- │                                                     │ * stars         2534 │
- │                                                     │                      │
- │                                                     │ depth 19   kills 163 │
- │                                                     │                      │
- │                                                     │ in view        clear │
- │                                                     │                      │
+ │                                                     │ DAEMON #055   lvl 03 │
+ │       ┌─────────┐                     ┌─────────┐   │ pid 24434  deploying │
+ │       │·········│         ┌──────┐    │·········│   │                      │
+ │       │·········│         │······│    │·········│   │ HP █████████   44/45 │
+ │       │·········│         │······│    │·········│   │ XP █░░░░░░░░     12% │
+ │       └──────+──┘         └+────+┘ ░░░+·········│   │                      │
+ │              ░             ░    ░ ░░  └──+──────┘   │ atk 08        def 03 │
+ │              ░           ░░░░░░░░░░      ░          │ ) grep            +2 │
+ │              ░           ░      ░        ░          │ [ linter          +1 │
+ │          ┌───+─┐  ┌──────+┐     ░      ┌─+───────┐  │ ! hotfix          x2 │
+ │          │·····+░░+·······│     ░      │·········│  │ * stars           32 │
+ │          │·····│  │·······│   ┌─+───┐  │·········│  │                      │
+ │          │·····│  │·······│   │·····│  │·········│  │ depth 02   kills 009 │
+ │          └─────┘  └───────┘   │····@+░░+·········│  │                      │
+ │                               │·····│  │·······>·│  │ in view        clear │
+ │                               └─────┘  └─────────┘  │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev/null/be1e 42% mapped · record depth 23 by #031 · 53 daemons lost      │
+ │ /usr/src 100% mapped · record depth 23 by #031 · 54 daemons lost           │
  └────────────────────────────────────────────────────────────────────────────┘
-- 073946  hit     segfault hit for 30 · critical · hp 72/137
-+ 073947  kill    squashed segfault · +107 xp
-! 073947  lvlup   daemon reached lvl 17 · +7 max hp
-+ 073975  kill    squashed memory_leak · +36 xp
-+ 073976  kill    squashed bug · +11 xp
-@@ 074003  deploy  deployed → depth 19 /dev/null/be1e @@
-+ 074034  kill    squashed memory_leak · +37 xp
++ 074381  kill    squashed off_by_one · +6 xp
+! 074411  equip   grep (+2 atk) replaces printf
++ 074425  kill    squashed off_by_one · +6 xp · critical
++ 074426  kill    squashed bug · +3 xp
++ 074428  kill    squashed null_pointer · +9 xp · critical
+! 074428  lvlup   daemon reached lvl 3 · +8 max hp
++ 074429  loot    collected 8 stars
 ```
 
 </details>
