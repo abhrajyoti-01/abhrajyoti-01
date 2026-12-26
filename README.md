@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=194" width="100%" alt="/dev/dungeon replay: daemon #55 at depth 6 /sys, turns 74440 to 74840" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=195" width="100%" alt="/dev/dungeon replay: daemon #55 at depth 9 /etc/init.d, turns 74840 to 75240" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#194</b> · rendered 2026-12-26 08:34 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#195</b> · rendered 2026-12-26 15:15 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 54 daemons lost · 4,011 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 54 daemons lost · 4,036 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #055 · depth 06 /sys · turn 074840 @@
+@@ /dev/dungeon · daemon #055 · depth 09 /etc/init.d · turn 075240 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #055   lvl 07 │
- │                                                     │ pid 24434  exploring │
- │                                                     │                      │
- │    ┌─────┐                                          │ HP ███████░░   60/76 │
- │    │·····│                                          │ XP ████░░░░░     45% │
- │    │·····│                                          │                      │
- │    │·····│                                          │ atk 18        def 08 │
- │    │·····│                                          │ ) valgrind        +8 │
- │    │·····│                                          │ [ ci_pipeline     +4 │
- │    └──+──┘        ┌──────+┐                         │ ! hotfix          x1 │
- │       ░           │·······│                         │ * stars          231 │
- │       ░           │··@····│                         │                      │
- │       ░ ┌─────┐   │·······│                         │ depth 06   kills 035 │
- │       ░░+·····+░░░+·······│                         │                      │
- │         │·····│   │·······│                         │ in view        clear │
- │         └─────┘   └───────┘                         │                      │
- │                                                     │                      │
+ │                                                     │ DAEMON #055   lvl 10 │
+ │                                                     │ pid 24434   fighting │
+ │                                       ┌─────────┐   │                      │
+ │                                       │·········│   │ HP █████████   94/98 │
+ │                                       │·········│   │ XP █░░░░░░░░     14% │
+ │                                       └───+─────┘   │                      │
+ │                                           ░         │ atk 23        def 12 │
+ │                                           ░         │ ) perf           +10 │
+ │                                           ░         │ [ fuzzer          +6 │
+ │                                           ░         │ ! hotfix          x2 │
+ │                               ┌+──────────+┐        │ * stars          329 │
+ │                               │··········l@│        │                      │
+ │                               │···········n│        │ depth 09   kills 060 │
+ │                               └────────────┘        │                      │
+ │                                                     │ in view            2 │
+ │                                                     │ n null_pointer   ███ │
+ │                                                     │ l memory_leak    ███ │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /sys 58% mapped · record depth 23 by #031 · 54 daemons lost                │
+ │ /etc/init.d 28% mapped · record depth 23 by #031 · 54 daemons lost         │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 074827  kill    squashed null_pointer · +14 xp
-- 074827  hit     segfault hit for 15 · critical · hp 45/76
-+ 074828  kill    squashed bug · +5 xp
-- 074828  hit     segfault hit for 15 · critical · hp 30/76
-! 074830  heal    applied a hotfix · +36 hp
-- 074831  hit     segfault hit for 15 · critical · hp 39/76
-+ 074834  kill    squashed segfault · +53 xp
+- 075207  hit     heisenbug hit for 16 · critical · hp 50/90
++ 075209  kill    squashed heisenbug · +41 xp
+! 075209  lvlup   daemon reached lvl 10 · +8 max hp
+# 075212  blink   heisenbug moved when observed
++ 075214  kill    squashed heisenbug · +41 xp
+! 075222  equip   fuzzer (+6 def) replaces ci_pipeline
+@@ 075229  deploy  deployed → depth 09 /etc/init.d @@
 ```
 
 </details>
