@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=197" width="100%" alt="/dev/dungeon replay: daemon #55 at depth 14 /dev/null/a708, turns 75640 to 76040" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=198" width="100%" alt="/dev/dungeon replay: daemon #55 at depth 17 /dev/null/81af, turns 76040 to 76440" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#197</b> · rendered 2026-12-26 23:01 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#198</b> · rendered 2026-12-27 02:29 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 54 daemons lost · 4,092 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 54 daemons lost · 4,122 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #055 · depth 14 /dev/null/a708 · turn 076040 @@
+@@ /dev/dungeon · daemon #055 · depth 17 /dev/null/81af · turn 076440 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #055   lvl 14 │
- │                   ┌────────┐                        │ pid 24434   fighting │
- │                   │········│                        │                      │
- │ ┌──────────┐      │········│                        │ HP █████░░░░  66/125 │
- │ │··········+░░░░░░+········│                        │ XP ░░░░░░░░░      2% │
- │ │··········│      │········│                        │                      │
- │ │··········│      └───────+┘                        │ atk 33        def 16 │
- │ │··········│              ░                         │ ) ebpf           +16 │
- │ └────+─────┘              ░                         │ [ formal_proof    +8 │
- │      ░                    ░░░░░░░░ ┌──+─────────┐   │ ! hotfix          x2 │
- │      ░                    ░      ░░+·@z·········│   │ * stars          974 │
- │   ┌──+──┐                          │·z··········│   │                      │
- │   │·····│                          │············│   │ depth 14   kills 116 │
- │   │·····│                          └────────────┘   │                      │
- │   │·····│                                           │ in view            2 │
- │   └─────┘                                           │ z zombie_process ██░ │
- │                                                     │ z zombie_process ███ │
+ │                                                     │ DAEMON #055   lvl 16 │
+ │              ┌────────────┐                         │ pid 24434  exploring │
+ │              │············│                         │                      │
+ │              │············│                         │ HP █████████ 138/141 │
+ │              └+───────+───┘                         │ XP █░░░░░░░░      7% │
+ │                       ░                             │                      │
+ │                       ░                             │ atk 35        def 17 │
+ │                       ░                             │ ) ebpf           +16 │
+ │                   ┌───+─────┐                       │ [ formal_proof    +8 │
+ │                   │·········+@░                     │ ! hotfix          x0 │
+ │                   │·········│                       │ * stars         1939 │
+ │                   │·········│                       │                      │
+ │                   │·········│                       │ depth 17   kills 146 │
+ │                   │·········│                       │                      │
+ │                   └─────────┘                       │ in view        clear │
+ │                                                     │                      │
+ │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /dev/null/a708 71% mapped · record depth 23 by #031 · 54 daemons lost      │
+ │ /dev/null/81af 44% mapped · record depth 23 by #031 · 54 daemons lost      │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 076031  kill    squashed off_by_one · +15 xp
-+ 076033  kill    squashed off_by_one · +15 xp
-- 076034  hit     race_condition hit for 17 · critical · hp 30/119
-! 076035  heal    applied a hotfix · +53 hp
-+ 076036  kill    squashed race_condition · +35 xp
-! 076036  lvlup   daemon reached lvl 14 · +6 max hp
-# 076040  revive  zombie_process re-parented to init · back for more
++ 076416  kill    squashed race_condition · +41 xp
+! 076416  lvlup   daemon reached lvl 16 · +9 max hp
++ 076418  kill    squashed race_condition · +41 xp
++ 076419  kill    squashed bug · +10 xp
++ 076420  loot    collected 85 stars
+# 076424  salvage scrapped a spare ebpf for 40 stars
+# 076428  salvage scrapped a spare ebpf for 40 stars
 ```
 
 </details>
