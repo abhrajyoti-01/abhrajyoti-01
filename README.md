@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=211" width="100%" alt="/dev/dungeon replay: daemon #59 at depth 3 /usr/lib, turns 81240 to 81640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=212" width="100%" alt="/dev/dungeon replay: daemon #59 at depth 6 /sys, turns 81640 to 82040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#211</b> · rendered 2026-12-30 19:26 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#212</b> · rendered 2026-12-31 00:39 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 58 daemons lost · 4,410 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 58 daemons lost · 4,435 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #059 · depth 03 /usr/lib · turn 081640 @@
+@@ /dev/dungeon · daemon #059 · depth 06 /sys · turn 082040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #059   lvl 03 │
- │                                                     │ pid 21655  exploring │
- │                                                     │                      │
- │                                        ░░           │ HP █████████   42/42 │
- │                                         @           │ XP ██░░░░░░░     24% │
- │                                         ░           │                      │
- │                                        ┌+─────┐     │ atk 10        def 04 │
- │                                        │······│     │ ) gdb             +4 │
- │                                        │······│     │ [ unit_tests      +2 │
- │                                        │······│     │ ! hotfix          x2 │
- │                                        └──────┘     │ * stars           27 │
- │                                                     │                      │
- │                                                     │ depth 03   kills 009 │
- │                                                     │                      │
+ │                                                     │ DAEMON #059   lvl 07 │
+ │                     ┌─────┐                         │ pid 21655  exploring │
+ │                     │·····│  ┌──────┐               │                      │
+ │                     │·····│  │······│               │ HP ██████░░░   46/67 │
+ │                     +·····│  │······│  ┌────────┐   │ XP ████░░░░░     44% │
+ │                     │·····│  │······│  │·····@··│   │                      │
+ │                     │·····│  └+─────┘  │········│   │ atk 20        def 07 │
+ │                     └────+┘   ░        └───────+┘   │ ) perf           +10 │
+ │                          ░  ░░░░░░░░░░░        ░    │ [ type_system     +3 │
+ │                          ░░░░         ░        ░    │ ! hotfix          x2 │
+ │                             ░        ┌+────────+──┐ │ * stars          272 │
+ │                                      │············│ │                      │
+ │                                      │············│ │ depth 06   kills 034 │
+ │                                      └────────────┘ │                      │
  │                                                     │ in view        clear │
  │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /usr/lib 13% mapped · record depth 23 by #031 · 58 daemons lost            │
+ │ /sys 54% mapped · record depth 23 by #031 · 58 daemons lost                │
  └────────────────────────────────────────────────────────────────────────────┘
-! 081555  lvlup   daemon reached lvl 3 · +6 max hp
-+ 081575  kill    squashed bug · +3 xp
-+ 081576  kill    squashed off_by_one · +6 xp
-+ 081596  kill    squashed bug · +3 xp · critical
-+ 081600  loot    collected 14 stars
-+ 081619  kill    squashed bug · +3 xp
-@@ 081634  deploy  deployed → depth 03 /usr/lib @@
+@@ 081987  deploy  deployed → depth 06 /sys @@
++ 081988  loot    stashed a hotfix (2/3)
++ 082030  kill    squashed race_condition · +21 xp
++ 082032  kill    squashed race_condition · +21 xp
++ 082036  kill    squashed zombie_process · +26 xp · critical
++ 082037  loot    collected 18 stars
+# 082039  salvage scrapped a spare valgrind for 25 stars
 ```
 
 </details>
@@ -283,7 +283,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 <sub>Regenerated every 30 minutes from the GitHub API by <a href=".github/scripts/update-readme.js"><code>update-readme.js</code></a>.</sub>
 
 <!-- GH:STATS:START -->
-<table align="center"><tr><td align="center" width="25%"><strong>37</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>204</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>147</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
+<table align="center"><tr><td align="center" width="25%"><strong>37</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>205</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>148</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
 <!-- GH:STATS:END -->
 
 <!-- GH:LANGUAGES:START -->
@@ -314,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 25 mins ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 8 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 14 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 6 hours ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 8 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 14 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
