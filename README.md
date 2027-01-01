@@ -35,21 +35,21 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=216" width="100%" alt="/dev/dungeon replay: daemon #61 at depth 6 /sys, turns 83240 to 83640" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=217" width="100%" alt="/dev/dungeon replay: daemon #62 at depth 1 /home, turns 83640 to 84040" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#216</b> · rendered 2027-01-01 02:41 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#217</b> · rendered 2027-01-01 10:55 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 60 daemons lost · 4,507 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 61 daemons lost · 4,523 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
 | :-: | :-- | :-: | :-: | :-- | --: |
+| `#061` | depth 8 · `/boot` | 9 | 53 | `segfault` | 1,161 turns |
 | `#060` | depth 5 · `/proc` | 5 | 25 | `deadlock` | 545 turns |
 | `#059` | depth 7 · `/dev` | 8 | 41 | `segfault` | 819 turns |
 | `#058` | depth 21 · `/dev/null/fa8c` | 18 | 186 | `zombie_process` | 2,911 turns |
 | `#057` | depth 5 · `/proc` | 6 | 29 | `zombie_process` | 722 turns |
-| `#056` | depth 7 · `/dev` | 8 | 43 | `segfault` | 954 turns |
 
 </details>
 
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #061 · depth 06 /sys · turn 083640 @@
+@@ /dev/dungeon · daemon #062 · depth 01 /home · turn 084040 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #061   lvl 07 │
- │                      ┌─────────┐                    │ pid 32400  deploying │
- │                      │·········│                    │                      │
- │                      │·········+░░░░░               │ HP █████████   71/74 │
- │                      └+────────┘    ░               │ XP ████████░     89% │
- │     ┌───────┐         ░            ┌+───────────┐   │                      │
- │     │·······│         ░            │············│   │ atk 18        def 07 │
- │     │·····@·+░░░░░ ┌──+─────┐      │············│   │ ) valgrind        +8 │
- │     └+──────┘    ░░+········│      │············│   │ [ type_system     +3 │
- │      ░             │········│      │············│   │ ! hotfix          x0 │
- │      ░             │········│      │············│   │ * stars          286 │
- │  ┌───+──┐          │········│      └────────────┘   │                      │
- │  │······│          │········│                       │ depth 06   kills 040 │
- │  │····>·│          └────────┘                       │                      │
- │  └──────┘                                           │ in view        clear │
- │                                                     │                      │
+ │                                                     │ DAEMON #062   lvl 01 │
+ │ ┌─────┐                                             │ pid 11227  exploring │
+ │ │·>···│                                             │                      │
+ │ │·····│                                             │ HP █████████   30/30 │
+ │ └───+─┘                      ┌─────────┐            │ XP ███████░░     75% │
+ │     ░                        │·········│            │                      │
+ │     ░                        │·········│            │ atk 06        def 03 │
+ │     ░     ┌───────────┐      │·········│            │ ) grep            +2 │
+ │     ░░░░░░+···········+░░░░░░+··@······│            │ [ unit_tests      +2 │
+ │     ░     │···········│      │·········+░░┌─────+─┐ │ ! hotfix          x1 │
+ │ ┌───+─┐   │···········│      └─────────┘ ░+·······│ │ * stars           10 │
+ │ │·····│   └───────────┘                   │·······│ │                      │
+ │ │·····│                                   │·······│ │ depth 01   kills 003 │
+ │ │·····│                                   └───────┘ │                      │
+ │ │·····│                                             │ in view        clear │
+ │ └─────┘                                             │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /sys 100% mapped · record depth 23 by #031 · 60 daemons lost               │
+ │ /home 86% mapped · record depth 23 by #031 · 61 daemons lost               │
  └────────────────────────────────────────────────────────────────────────────┘
-+ 083506  kill    squashed zombie_process · +26 xp
-# 083509  revive  zombie_process re-parented to init · back for more
-+ 083511  kill    squashed zombie_process · +26 xp
-+ 083571  kill    squashed segfault · +53 xp
-+ 083574  kill    squashed memory_leak · +18 xp
-+ 083580  loot    collected 54 stars
-# 083593  salvage scrapped a spare strace for 20 stars
+! 083940  equip   grep (+2 atk) replaces printf
++ 083951  kill    squashed bug · +3 xp
++ 083953  kill    squashed bug · +3 xp · critical
++ 083955  kill    squashed bug · +3 xp
+! 083979  equip   linter (+1 def) replaces no_tests
+! 083981  equip   unit_tests (+2 def) replaces linter
+# 084001  salvage scrapped a spare grep for 10 stars
 ```
 
 </details>
@@ -283,7 +283,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 <sub>Regenerated every 30 minutes from the GitHub API by <a href=".github/scripts/update-readme.js"><code>update-readme.js</code></a>.</sub>
 
 <!-- GH:STATS:START -->
-<table align="center"><tr><td align="center" width="25%"><strong>37</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>208</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>148</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
+<table align="center"><tr><td align="center" width="25%"><strong>37</strong><br /><sub>Repositories</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Stars</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Forks</sub></td><td align="center" width="25%"><strong>10</strong><br /><sub>Followers</sub></td></tr><tr><td align="center" width="25%"><strong>208</strong><br /><sub>Contributions (1y)</sub></td><td align="center" width="25%"><strong>148</strong><br /><sub>Commits (1y)</sub></td><td align="center" width="25%"><strong>11</strong><br /><sub>Pull requests</sub></td><td align="center" width="25%"><strong>0</strong><br /><sub>Issues opened</sub></td></tr></table>
 <!-- GH:STATS:END -->
 
 <!-- GH:LANGUAGES:START -->
@@ -314,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 1 day ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 9 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 15 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 2 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 9 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 16 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
