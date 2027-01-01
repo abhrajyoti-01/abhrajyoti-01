@@ -35,12 +35,12 @@ class Abhrajyoti:
 A **zero-player roguelike that lives inside this README.** Nobody controls it, not even me. Every 30 minutes a GitHub Action loads the world from [`game/state.json`](game/state.json), simulates 400 turns and records every one of them; the replay below auto-plays those real turns on loop until the next frame lands. The daemon `@` explores a procedurally generated filesystem, squashes bugs, picks up better debugging tools and goes deeper until something kills it. Then the next daemon is forked.
 
 <!-- DUNGEON:START -->
-<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=217" width="100%" alt="/dev/dungeon replay: daemon #62 at depth 1 /home, turns 83640 to 84040" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abhrajyoti-01/abhrajyoti-01/output/dungeon.svg?frame=218" width="100%" alt="/dev/dungeon replay: daemon #62 at depth 4 /var/log, turns 84040 to 84440" /></p>
 
-<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#217</b> · rendered 2027-01-01 10:55 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
+<p align="center"><sub>↻ auto-playing the <b>400 turns</b> simulated in frame <b>#218</b> · rendered 2027-01-01 18:49 UTC by GitHub Actions · a new frame every ~30 minutes</sub></p>
 
 <details>
-<summary><b>Graveyard</b> · 61 daemons lost · 4,523 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
+<summary><b>Graveyard</b> · 61 daemons lost · 4,535 bugs squashed · deepest dive: depth 23 by daemon #31</summary>
 <br />
 
 | daemon | reached | lvl | kills | killed by | uptime |
@@ -58,35 +58,35 @@ A **zero-player roguelike that lives inside this README.** Nobody controls it, n
 <br />
 
 ```diff
-@@ /dev/dungeon · daemon #062 · depth 01 /home · turn 084040 @@
+@@ /dev/dungeon · daemon #062 · depth 04 /var/log · turn 084440 @@
  ┌─────────────────────────────────────────────────────┬──────────────────────┐
- │                                                     │ DAEMON #062   lvl 01 │
- │ ┌─────┐                                             │ pid 11227  exploring │
- │ │·>···│                                             │                      │
- │ │·····│                                             │ HP █████████   30/30 │
- │ └───+─┘                      ┌─────────┐            │ XP ███████░░     75% │
- │     ░                        │·········│            │                      │
- │     ░                        │·········│            │ atk 06        def 03 │
- │     ░     ┌───────────┐      │·········│            │ ) grep            +2 │
- │     ░░░░░░+···········+░░░░░░+··@······│            │ [ unit_tests      +2 │
- │     ░     │···········│      │·········+░░┌─────+─┐ │ ! hotfix          x1 │
- │ ┌───+─┐   │···········│      └─────────┘ ░+·······│ │ * stars           10 │
- │ │·····│   └───────────┘                   │·······│ │                      │
- │ │·····│                                   │·······│ │ depth 01   kills 003 │
- │ │·····│                                   └───────┘ │                      │
- │ │·····│                                             │ in view        clear │
- │ └─────┘                                             │                      │
+ │                                                     │ DAEMON #062   lvl 04 │
+ │                                                     │ pid 11227  exploring │
+ │                                                     │                      │
+ │                                                     │ HP █████████   53/53 │
+ │                                                     │ XP █░░░░░░░░      6% │
+ │                                                     │                      │
+ │                                          ┌──────┐   │ atk 13        def 05 │
+ │                                          │······│   │ ) strace          +6 │
+ │                                          +@·····│   │ [ unit_tests      +2 │
+ │                                          └──────┘   │ ! hotfix          x3 │
+ │                                                     │ * stars           83 │
+ │                                                     │                      │
+ │                                                     │ depth 04   kills 015 │
+ │                                                     │                      │
+ │                                                     │ in view        clear │
+ │                                                     │                      │
  │                                                     │                      │
  ├─────────────────────────────────────────────────────┴──────────────────────┤
- │ /home 86% mapped · record depth 23 by #031 · 61 daemons lost               │
+ │ /var/log 6% mapped · record depth 23 by #031 · 61 daemons lost             │
  └────────────────────────────────────────────────────────────────────────────┘
-! 083940  equip   grep (+2 atk) replaces printf
-+ 083951  kill    squashed bug · +3 xp
-+ 083953  kill    squashed bug · +3 xp · critical
-+ 083955  kill    squashed bug · +3 xp
-! 083979  equip   linter (+1 def) replaces no_tests
-! 083981  equip   unit_tests (+2 def) replaces linter
-# 084001  salvage scrapped a spare grep for 10 stars
+! 084389  equip   strace (+6 atk) replaces grep
++ 084399  loot    collected 12 stars
++ 084414  kill    squashed null_pointer · +10 xp
++ 084416  kill    squashed race_condition · +16 xp
+! 084416  lvlup   daemon reached lvl 4 · +7 max hp
+# 084428  salvage scrapped a spare gdb for 15 stars
+@@ 084436  deploy  deployed → depth 04 /var/log @@
 ```
 
 </details>
@@ -314,7 +314,7 @@ Telegram bot for Brainware University student self-service: attendance, fees, ma
 **Recently pushed**
 
 <!-- GH:RECENT:START -->
-<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 2 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 9 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 16 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
+<table><tr><td width="6%"><strong>01</strong></td><td><a href="https://github.com/abhrajyoti-01/CleanBox"><strong>CleanBox</strong></a><br /><sub>Android app for films, series and live TV: endless browsing, language switching, ge…</sub></td><td align="right"><sub> · 2 days ago</sub></td></tr><tr><td width="6%"><strong>02</strong></td><td><a href="https://github.com/abhrajyoti-01/DBMS-Assignments"><strong>DBMS-Assignments</strong></a></td><td align="right"><sub> · 10 days ago</sub></td></tr><tr><td width="6%"><strong>03</strong></td><td><a href="https://github.com/abhrajyoti-01/face-recognition-access-control"><strong>face-recognition-access-control</strong></a><br /><sub>Real-time face detection and recognition system for access control (YuNet + ResNet-…</sub></td><td align="right"><sub><code>Python</code> · 16 days ago</sub></td></tr><tr><td width="6%"><strong>04</strong></td><td><a href="https://github.com/abhrajyoti-01/curl-cffi-php"><strong>curl-cffi-php</strong></a></td><td align="right"><sub><code>PHP</code> · 1 month ago</sub></td></tr><tr><td width="6%"><strong>05</strong></td><td><a href="https://github.com/abhrajyoti-01/arequest"><strong>arequest</strong></a><br /><sub>🚀 High-performance asynchronous HTTP client with a requests-compatible API — simpl…</sub></td><td align="right"><sub><code>Python</code> · 2 months ago</sub></td></tr></table>
 <!-- GH:RECENT:END -->
 
 <br />
